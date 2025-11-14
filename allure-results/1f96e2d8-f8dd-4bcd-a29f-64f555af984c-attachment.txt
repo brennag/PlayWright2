@@ -1,0 +1,11 @@
+[SetGeofenceOpacityLevel] Geofence="GeoFence_1758269344106" Opacity=0: ❌ Error occurred: expect(locator).toBeVisible() failed
+
+Locator:  locator('//div[@class=\'geofence-popover shift-right-with-normal-map-icon map-left-popover-panel cd-tabbable-panel\']')
+Expected: visible
+Received: <element(s) not found>
+Timeout:  10000ms
+
+Call log:
+  - Expect "toBeVisible" with timeout 10000ms
+  - waiting for locator('//div[@class=\'geofence-popover shift-right-with-normal-map-icon map-left-popover-panel cd-tabbable-panel\']')
+

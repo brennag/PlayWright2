@@ -1,0 +1,7 @@
+Create Contact page opened
+No of rows: 13
+Pass: Unit filters correctly applied
+Unit 'AS01' Selected successfully
+"UNIT PROPERTIES" command is executed
+Dialog "AS01 - Edit Unit Properties" displayed
+Personnel added successfully to the unit

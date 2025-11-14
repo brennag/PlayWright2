@@ -1,0 +1,1 @@
+Fail: Edit Unit Properties dialog  NOT displayed for AD1

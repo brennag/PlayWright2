@@ -1,0 +1,4 @@
+[SetGeofenceOpacityLevel] Geofence="GeoFence_1758269344106" Opacity=0: ❌ Error occurred: locator.waitFor: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator('//li[contains(@class,\'layers-list-group-item\')]//label[@title=\'GeoFence_1758269344106\']/ancestor::li').locator('.rc-slider-handle') to be visible
+

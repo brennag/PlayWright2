@@ -1,0 +1,49 @@
+[2025-10-30 10:36:16] 
+=======================C:\Users\gbrennan\PlayWrightGB\Automated Testing\tests\Public&Partners\sendMessage.spec.ts==========================
+
+[2025-10-30 10:36:17] ==Send SMS and Email ==
+
+Create Contact page opened
+Navigating to 'Communications > Send SMS' menu.
+[2025-10-30 10:37:09] Navigating to 'Communications > Send SMS' menu.
+
+Number of options provided in Menu: 2
+Menu options: Communications, Send SMS
+Side Menu Opened
+Side Menu is visible
+Menu button clicked.
+Navigating to option 'Communications' (index 0).
+Found 12 collapsible elements in the menu.
+Checking collapsible element 0: 'Workspace Settings'
+Checking collapsible element 1: 'Coverage'
+Checking collapsible element 2: 'Preferences / Settings'
+Checking collapsible element 3: 'ActionsSessionUnitIncidentCommunicationsInquiryDisplayGeneral Ad-Hoc Timer'
+Match found for 'Communications' in collapsible element 3.
+Dropdown for 'Communications' is closed. Clicking to open it.
+Finished processing option 'Communications' (index 0).
+Handling the last option in the list: 'Send SMS'
+The last option 'Send SMS' is a non-collapsible menu item. Clicking it now.
+Filling phone number field with: 07412511475
+[2025-10-30 10:37:13] Filling phone number field with: 07412511475
+
+Phone number 07412511475 entered successfully.
+[2025-10-30 10:37:14] Phone number 07412511475 entered successfully.
+
+Selecting predefined message: '15 Min Charter Time (Priority 1)'
+[2025-10-30 10:37:15] Selecting predefined message: '15 Min Charter Time (Priority 1)'
+
+Displaying formatted message based on template.
+[2025-10-30 10:37:18] Displaying formatted message based on template.
+
+Submitting the SMS message.
+[2025-10-30 10:37:19] Submitting the SMS message.
+
+✅ SMS has been successfully submitted.
+[2025-10-30 10:37:20] ✅ SMS has been successfully submitted.
+
+Email not provided.
+Caller Location not provided.
+Caller Address not provided.
+Caller details correctly populated
+[2025-10-30 10:37:41] Pass :Caller Details Saved Successfully
+

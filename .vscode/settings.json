@@ -1,0 +1,5 @@
+// .vscode/settings.json
+{
+  "typescript.showUnused": true,
+  "javascript.showUnused": true
+}

@@ -1,0 +1,52 @@
+[
+{
+    "Operatorusername":"paravapalli",
+   "Operatorpassword":"Ingr.123456",
+   "FCOusername":"FCO4",
+   "FCOpassword":"HxGN@123456",
+   "FCOposition":"101/AP",
+   "URL":"https://metps-dispatch.hexagonsi.com/oncall",
+   "Operatorposition":"101/AP",
+   "language":"English - UK",
+   "OperatorRole":"AS Operator (BCU - AS - Despatch Operator)",
+   "OperatorWorkspace":"DespASE",
+   "FCORole":"First Contact Operator (First Contact OS - First Contact Operator)",
+   "FCOWorkspace":"FC0 1 Screen"
+},
+{
+    "Operatorusername":"AU2",
+    "Operatorpassword":"Ingr@123456",
+    "FCOusername":"AU2",
+    "FCOpassword":"Ingr@123456",
+    "FCOposition":"10101/FCO1",
+    "URL":"https://metps-dispatch.hexagonsi.com/oncall",
+    "Operatorposition":"10101/AU2",
+    "language":"English - UK",
+    "OperatorRole":"AS Operator (BCU - AS - Despatch Operator)",
+    "OperatorWorkspace":"DespASE",
+    "FCORole":"First Contact Operator (First Contact OS - First Contact Operator)",
+    "FCOWorkspace":"FC0 1 Screen",
+    "IncidentLocation" :"33 ABERCORN WAY LONDON SE1 5HR",
+    "IncidentType":"A01 - Anti Social Behaviour (ASB) - Personal",
+    "IncidentSubType":"AQ03 - Inconsiderate Behaviour - Squatting"
+
+},
+{
+    "Operatorusername":"vpatlola",
+   "Operatorpassword":"HxGN@123456",
+   "FCOusername":"FCO4",
+   "FCOpassword":"HxGN@123456",
+   "FCOposition":"10104/FCO4",
+   "URL":"https://metps-dispatch.hexagonsi.com/oncall",
+   "Operatorposition":"111104/vpatlola",
+   "language":"English - UK",
+   "OperatorRole":"AS Operator (BCU - AS - Despatch Operator)",
+   "OperatorWorkspace":"DespASE",
+   "FCORole":"First Contact Operator (First Contact OS - First Contact Operator)",
+   "FCOWorkspace":"FC0 1 Screen",
+   "IncidentLocation" :"24 ELMWOOD ROAD LONDON SE24 9NU",
+   "IncidentType":"P09 - Domestic Incident",
+   "IncidentSubType":"PQ33 - In Progress"
+
+}
+]

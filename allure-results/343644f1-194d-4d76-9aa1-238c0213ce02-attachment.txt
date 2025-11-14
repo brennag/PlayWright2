@@ -1,0 +1,12 @@
+Create Contact page opened
+No of rows: 13
+Pass: Unit filters correctly applied
+Unit 'AS01' Selected successfully
+"UNIT PROPERTIES" command is executed
+Dialog "AS01 - Edit Unit Properties" displayed
+Personnel added successfully to the unit
+Dialog "Edit Unit Properties" displayed
+Dialog "Unit History" NOT displayed. Invoking the dialog using command.
+"Unit History -u AS01" command is executed
+Dialog "Unit History" displayed after invoking the command
+Unit History NOT available for the search criteria

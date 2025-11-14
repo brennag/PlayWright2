@@ -1,0 +1,157 @@
+{
+
+  "DBServername": "metpsprd7777bzqaxfsjg.database.windows.net",
+  "DBname": "sqldb-metpsprddispatch",
+  "DBusername": "metpsDbOwner",
+  "DBpassword": "D2jwwhleaoxw32x!",
+
+
+  "Username": "gpoola",
+  "Password": "OnCall@123456",
+  "Location": "CATHEDRAL SQUARE MONTAGUE CLOSE LONDON SE1 9DA",
+  "EventType": "C02 - Sexual Offences",
+  "EventSubType": "CQ09 - Suspect not Present",
+
+
+  "SearchText": [
+    "MPS",
+    "SE1 7AP",
+    "C01",
+    "ASE",
+    "C05, Suspect Present, AS, 27 ALBERT",
+    "xxyxx"
+  ],
+
+  "UnitsBoardColumns": [
+    "Unit id",
+    "Info",
+    "Linked unit",
+    "Status",
+    "Time in status",
+    "Updates",  
+    "Type",
+    "Timer",
+    "Incident",
+    "Queue",
+    "Agency",
+    "Despatch group",
+    "Unit group name",
+    "Current location",    
+    "Sector",
+    "Gps status",
+    "Personnel skills",
+    "Alarm",
+    "Rvp",
+    "Incident type",
+    "Incident subtype",
+    "Geofence",
+    "Gps time"
+  ],
+
+
+  "LoginUsername": [
+    "D-IBC-001",
+    "D-IBC-002",
+    "D-IBC-004",
+    "D-IBC-005",
+    "D-IBC-006",
+    "D-IBC-007",
+    "D-IBC-008",
+    "D-IBC-009",
+    "D-IBC-0023",
+    "D-IBC-0010",
+    "D-IBC-0013",
+    "D-IBC-0015",
+    "D-IBC-0016",
+    "D-IBC-0017"
+  ],
+  "LoginPassword": [
+    "Cad@123456",
+    "Cad@123456",
+    "Cad@123456",
+    "Cad@123456",
+    "Cad@123456",
+    "Cad@123456",
+    "Cad@123456",
+    "Cad@123456",
+    "Cad@123456",
+    "Cad@123456",
+    "Cad@123456",
+    "Cad@123456",
+    "Cad@123456",
+    "Cad@123456"
+  ],
+  "RoleName":[
+          "AS Operator"
+      ],
+    "Workspace":[
+          "DespASE"
+      ],
+    
+
+  "RoleData": [
+
+    {
+      "DGroup": "AS",
+      "ExpectedTabs": [ "AS", "ASE", "ASE Assistance Requested", "ASE Support", "Recent List" ]
+    },
+    {
+      "DGroup": "SW",
+      "ExpectedTabs": [ "SW", "SWE", "SWE Assistance Requested", "SWE Supervision", "SWE Ready to Close", "Recent List" ]
+    },
+    {
+      "DGroup": "CN",
+      "ExpectedTabs": [ "CN", "CN OPS SNT Sergeant", "Recent List" ]
+    },
+    {
+      "DGroup": "NE",
+      "ExpectedTabs": [ "NE", "NE CID/SG Sergeant", "Recent List" ]
+    },
+    {
+      "DGroup": "EA",
+      "ExpectedTabs": [ "EA", "EA OPS Inspector", "Recent List" ]
+    },
+    {
+      "DGroup": "CoLP",
+      "ExpectedTabs": [ "CoLP CID/SG Sergeant", "CoLP", "Recent List" ]
+    },
+    {
+      "DGroup": "WA",
+      "ExpectedTabs": [ "WAW", "WAW Duty Officer", "Recent List" ]
+    },
+    {
+      "DGroup": "CN",
+      "ExpectedTabs": [ "CNW", "CNW Section Sergeant", "Recent List" ]
+    },
+    {
+      "DGroup": "CNW",
+      "ExpectedTabs": [ "CNW", "CNW Patrol Sergeant", "Recent List" ]
+    },
+    {
+      "DGroup": "AS",
+      "ExpectedTabs": [ "AS", "AS LRT", "Recent List" ]
+    },
+    {
+      "DGroup": "AS",
+      "ExpectedTabs": [ "Aviation Assistance", "Aviation Supervision", "Aviation", "Recent List" ]
+    },
+    {
+      "DGroup": "CoLP",
+      "ExpectedTabs": [ "CoLP Events", "CoLP Events Assistance", "Recent List" ]
+    },
+    {
+      "DGroup": "AS",
+      "ExpectedTabs": [ "METCC FC Duty Officer", "SDM", "Recent List" ]
+    },
+    {
+      "DGroup": "AS",
+      "ExpectedTabs": [ "Casualty Bureau", "Recent List" ]
+    }
+  ],
+
+  "IncidentsTabColumns": [ "Unassigned", "Assigned", "Awaits Tasking", "Awaiting Review" ]
+
+
+
+}
+

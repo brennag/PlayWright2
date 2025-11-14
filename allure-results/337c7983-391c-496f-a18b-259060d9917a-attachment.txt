@@ -1,0 +1,7 @@
+Create Contact page opened
+No of rows: 14
+Pass: Unit filters correctly applied
+Unit 'AD1' Selected successfully
+"UNIT PROPERTIES" command is executed
+Dialog "AD1 - Edit Unit Properties" displayed
+Personnel added successfully to the unit

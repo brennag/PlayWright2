@@ -1,0 +1,11 @@
+[SetGeofenceOpacityLevel] Geofence="GeoFence_1758269344106" Opacity=0: ⚠️ Error closing Geofence editor: expect(locator).toBeVisible() failed
+
+Locator:  locator('//div[@class=\'geofence-close-panel\']')
+Expected: visible
+Received: <element(s) not found>
+Timeout:  100000ms
+
+Call log:
+  - Expect "toBeVisible" with timeout 100000ms
+  - waiting for locator('//div[@class=\'geofence-close-panel\']')
+

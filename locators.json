@@ -1,0 +1,997 @@
+[
+  {
+    "tagName": "h3",
+    "textContent": "Layers",
+    "selector": "h3.map-legend-popover-title"
+  },
+  {
+    "tagName": "div",
+    "textContent": "Base LayersOverlay Layers||Incidents||Scheduled Incidents||RVPs||Units||Persons||Special SituationsPolygonsPointsBothOpacity100%||Map Utilities||Points of Interest||MPS Boundaries||Emergency Service Boundaries||Traffic||CCTV||Emergency Calls",
+    "selector": "div.tab-container.flex-col"
+  },
+  {
+    "tagName": "div",
+    "textContent": "Base LayersOverlay Layers",
+    "selector": "div.tab-container-headers.flex-row.flex-no-shrink"
+  },
+  {
+    "tagName": "div",
+    "textContent": "Base Layers",
+    "selector": "div.div-onetab-menu_map_base_layers.tab-container-tab"
+  },
+  {
+    "tagName": "span",
+    "textContent": "Base Layers",
+    "selector": "span#tab-container-tab-text-menu_map_base_layers.tab-container-tab-text"
+  },
+  {
+    "tagName": "div",
+    "textContent": "Overlay Layers",
+    "selector": "div.div-onetab-menu_map_overlay_layers.tab-container-tab.tab-header-selected"
+  },
+  {
+    "tagName": "span",
+    "textContent": "Overlay Layers",
+    "selector": "span#tab-container-tab-text-menu_map_overlay_layers.tab-container-tab-text"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Incidents||Scheduled Incidents||RVPs||Units||Persons||Special SituationsPolygonsPointsBothOpacity100%||Map Utilities||Points of Interest||MPS Boundaries||Emergency Service Boundaries||Traffic||CCTV||Emergency Calls",
+    "selector": "div.tab-container-bodies"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Incidents||Scheduled Incidents||RVPs||Units||Persons||Special SituationsPolygonsPointsBothOpacity100%||Map Utilities||Points of Interest||MPS Boundaries||Emergency Service Boundaries||Traffic||CCTV||Emergency Calls",
+    "selector": "div.layers-main"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Incidents||Scheduled Incidents||RVPs||Units||Persons||Special SituationsPolygonsPointsBothOpacity100%||Map Utilities||Points of Interest||MPS Boundaries||Emergency Service Boundaries||Traffic||CCTV||Emergency Calls",
+    "selector": "div.layer-search-and-list"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.search-bar-wrapper"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.search-bar-outer-wrapper"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.search-bar-inner-wrapper.has-search-icon.search-icon-right"
+  },
+  {
+    "tagName": "input",
+    "textContent": "",
+    "selector": "input.search-bar-input.cd-tabbable-focused"
+  },
+  {
+    "tagName": "img",
+    "textContent": "",
+    "selector": "img.search-bar-search-icon"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Incidents||Scheduled Incidents||RVPs||Units||Persons||Special SituationsPolygonsPointsBothOpacity100%||Map Utilities||Points of Interest||MPS Boundaries||Emergency Service Boundaries||Traffic||CCTV||Emergency Calls",
+    "selector": "div.layers-list-pane"
+  },
+  {
+    "tagName": "ul",
+    "textContent": "||Incidents||Scheduled Incidents||RVPs||Units||Persons||Special SituationsPolygonsPointsBothOpacity100%||Map Utilities||Points of Interest||MPS Boundaries||Emergency Service Boundaries||Traffic||CCTV||Emergency Calls",
+    "selector": "ul.layers-list-group.list-group"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Incidents",
+    "selector": "div.legend-parent-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Incidents",
+    "selector": "div.map-border-style.false"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Incidents",
+    "selector": "div#3fadeb64-0de7-4f3f-a29b-0be8043a1573"
+  },
+  {
+    "tagName": "li",
+    "textContent": "||Incidents",
+    "selector": "li.list-group-item.layers-list-group-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Incidents",
+    "selector": "div.flex-row.flex-grow.flex-align-center"
+  },
+  {
+    "tagName": "span",
+    "textContent": "||",
+    "selector": "span.react-sortable-layer-list-item-handle"
+  },
+  {
+    "tagName": "span",
+    "textContent": "Incidents",
+    "selector": "span.legend-name"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.toggle-wrap.flex-row.flex-align-center.flex-pull-right"
+  },
+  {
+    "tagName": "button",
+    "textContent": "",
+    "selector": "button.toggle-button"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.outer-slider.active"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.inner-slider.cd-not-clickable"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Scheduled Incidents",
+    "selector": "div.legend-parent-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Scheduled Incidents",
+    "selector": "div.map-border-style.false"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Scheduled Incidents",
+    "selector": "div#611f66d0-6e54-4a19-a451-4c2e8287b35a"
+  },
+  {
+    "tagName": "li",
+    "textContent": "||Scheduled Incidents",
+    "selector": "li.list-group-item.layers-list-group-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Scheduled Incidents",
+    "selector": "div.flex-row.flex-grow.flex-align-center"
+  },
+  {
+    "tagName": "span",
+    "textContent": "||",
+    "selector": "span.react-sortable-layer-list-item-handle"
+  },
+  {
+    "tagName": "span",
+    "textContent": "Scheduled Incidents",
+    "selector": "span.legend-name"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.toggle-wrap.flex-row.flex-align-center.flex-pull-right"
+  },
+  {
+    "tagName": "button",
+    "textContent": "",
+    "selector": "button.toggle-button"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.outer-slider"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.inner-slider.cd-not-clickable"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||RVPs",
+    "selector": "div.legend-parent-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||RVPs",
+    "selector": "div.map-border-style.false"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||RVPs",
+    "selector": "div#7f7e59ce-7953-4bb1-Bcc6-ec09f1552914"
+  },
+  {
+    "tagName": "li",
+    "textContent": "||RVPs",
+    "selector": "li.list-group-item.layers-list-group-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||RVPs",
+    "selector": "div.flex-row.flex-grow.flex-align-center"
+  },
+  {
+    "tagName": "span",
+    "textContent": "||",
+    "selector": "span.react-sortable-layer-list-item-handle"
+  },
+  {
+    "tagName": "span",
+    "textContent": "RVPs",
+    "selector": "span.legend-name"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.toggle-wrap.flex-row.flex-align-center.flex-pull-right"
+  },
+  {
+    "tagName": "button",
+    "textContent": "",
+    "selector": "button.toggle-button"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.outer-slider"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.inner-slider.cd-not-clickable"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Units",
+    "selector": "div.legend-parent-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Units",
+    "selector": "div.map-border-style.false"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Units",
+    "selector": "div#9562a97c-f7d3-41ee-9d52-01b7e1d98df1"
+  },
+  {
+    "tagName": "li",
+    "textContent": "||Units",
+    "selector": "li.list-group-item.layers-list-group-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Units",
+    "selector": "div.flex-row.flex-grow.flex-align-center"
+  },
+  {
+    "tagName": "span",
+    "textContent": "||",
+    "selector": "span.react-sortable-layer-list-item-handle"
+  },
+  {
+    "tagName": "span",
+    "textContent": "Units",
+    "selector": "span.legend-name"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.toggle-wrap.flex-row.flex-align-center.flex-pull-right"
+  },
+  {
+    "tagName": "button",
+    "textContent": "",
+    "selector": "button.toggle-button"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.outer-slider.active"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.inner-slider.cd-not-clickable"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Persons",
+    "selector": "div.legend-parent-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Persons",
+    "selector": "div.map-border-style.false"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Persons",
+    "selector": "div#d404a0b9-f287-4894-8066-34d704b0c5d3"
+  },
+  {
+    "tagName": "li",
+    "textContent": "||Persons",
+    "selector": "li.list-group-item.layers-list-group-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Persons",
+    "selector": "div.flex-row.flex-grow.flex-align-center"
+  },
+  {
+    "tagName": "span",
+    "textContent": "||",
+    "selector": "span.react-sortable-layer-list-item-handle"
+  },
+  {
+    "tagName": "span",
+    "textContent": "Persons",
+    "selector": "span.legend-name"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.toggle-wrap.flex-row.flex-align-center.flex-pull-right"
+  },
+  {
+    "tagName": "button",
+    "textContent": "",
+    "selector": "button.toggle-button"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.outer-slider"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.inner-slider.cd-not-clickable"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Special SituationsPolygonsPointsBothOpacity100%",
+    "selector": "div.legend-parent-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Special SituationsPolygonsPointsBothOpacity100%",
+    "selector": "div.map-border-style.false"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Special SituationsPolygonsPointsBothOpacity100%",
+    "selector": "div#bb632c42-ff47-45b4-95c6-38bc93c1a2d2"
+  },
+  {
+    "tagName": "li",
+    "textContent": "||Special SituationsPolygonsPointsBothOpacity100%",
+    "selector": "li.list-group-item.layers-list-group-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Special Situations",
+    "selector": "div.flex-row.flex-grow.flex-align-center"
+  },
+  {
+    "tagName": "span",
+    "textContent": "||",
+    "selector": "span.react-sortable-layer-list-item-handle"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.ss-expander"
+  },
+  {
+    "tagName": "span",
+    "textContent": "Special Situations",
+    "selector": "span.legend-name"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.toggle-wrap.flex-row.flex-align-center.flex-pull-right"
+  },
+  {
+    "tagName": "button",
+    "textContent": "",
+    "selector": "button.toggle-button"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.outer-slider.active"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.inner-slider.cd-not-clickable"
+  },
+  {
+    "tagName": "div",
+    "textContent": "PolygonsPointsBoth",
+    "selector": "div"
+  },
+  {
+    "tagName": "div",
+    "textContent": "PolygonsPointsBoth",
+    "selector": "div.ss-shapes"
+  },
+  {
+    "tagName": "div",
+    "textContent": "Polygons",
+    "selector": "div.hxgn-radio-button"
+  },
+  {
+    "tagName": "input",
+    "textContent": "",
+    "selector": "input#polygons"
+  },
+  {
+    "tagName": "label",
+    "textContent": "Polygons",
+    "selector": "label.cd-tabbable"
+  },
+  {
+    "tagName": "div",
+    "textContent": "Polygons",
+    "selector": "div"
+  },
+  {
+    "tagName": "div",
+    "textContent": "Points",
+    "selector": "div.hxgn-radio-button"
+  },
+  {
+    "tagName": "input",
+    "textContent": "",
+    "selector": "input#points"
+  },
+  {
+    "tagName": "label",
+    "textContent": "Points",
+    "selector": "label.cd-tabbable"
+  },
+  {
+    "tagName": "div",
+    "textContent": "Points",
+    "selector": "div"
+  },
+  {
+    "tagName": "div",
+    "textContent": "Both",
+    "selector": "div.hxgn-radio-button"
+  },
+  {
+    "tagName": "input",
+    "textContent": "",
+    "selector": "input#rbMapLegendSSBoth"
+  },
+  {
+    "tagName": "label",
+    "textContent": "Both",
+    "selector": "label.cd-tabbable"
+  },
+  {
+    "tagName": "div",
+    "textContent": "Both",
+    "selector": "div"
+  },
+  {
+    "tagName": "div",
+    "textContent": "Opacity100%",
+    "selector": "div.flex-row.flex-grow.flex-align-center.opacity-row"
+  },
+  {
+    "tagName": "div",
+    "textContent": "Opacity100%",
+    "selector": "div.label-input-group"
+  },
+  {
+    "tagName": "label",
+    "textContent": "Opacity",
+    "selector": "label"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.rc-slider.opacity-slider.rc-slider-horizontal"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.rc-slider-rail"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.rc-slider-track"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.rc-slider-step"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.rc-slider-handle"
+  },
+  {
+    "tagName": "output",
+    "textContent": "100%",
+    "selector": "output"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Map Utilities",
+    "selector": "div.legend-parent-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Map Utilities",
+    "selector": "div.map-border-style.group-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Map Utilities",
+    "selector": "div#6f85ff08-606f-4804-bed3-a5db391d03ef"
+  },
+  {
+    "tagName": "li",
+    "textContent": "||Map Utilities",
+    "selector": "li.list-group-item.layers-list-group-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Map Utilities",
+    "selector": "div.flex-row.flex-grow.flex-align-center"
+  },
+  {
+    "tagName": "span",
+    "textContent": "||",
+    "selector": "span.react-sortable-layer-list-item-handle"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.ss-expander"
+  },
+  {
+    "tagName": "span",
+    "textContent": "Map Utilities",
+    "selector": "span.legend-name"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.toggle-wrap.flex-row.flex-align-center.flex-pull-right"
+  },
+  {
+    "tagName": "button",
+    "textContent": "",
+    "selector": "button.toggle-button"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.outer-slider.active"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.inner-slider.cd-not-clickable"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Points of Interest",
+    "selector": "div.legend-parent-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Points of Interest",
+    "selector": "div.map-border-style.group-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Points of Interest",
+    "selector": "div#9fef0cbf-542a-415a-aaa8-a49f14e5809e"
+  },
+  {
+    "tagName": "li",
+    "textContent": "||Points of Interest",
+    "selector": "li.list-group-item.layers-list-group-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Points of Interest",
+    "selector": "div.flex-row.flex-grow.flex-align-center"
+  },
+  {
+    "tagName": "span",
+    "textContent": "||",
+    "selector": "span.react-sortable-layer-list-item-handle"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.ss-expander"
+  },
+  {
+    "tagName": "span",
+    "textContent": "Points of Interest",
+    "selector": "span.legend-name"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.toggle-wrap.flex-row.flex-align-center.flex-pull-right"
+  },
+  {
+    "tagName": "button",
+    "textContent": "",
+    "selector": "button.toggle-button"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.outer-slider.active"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.inner-slider.cd-not-clickable"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||MPS Boundaries",
+    "selector": "div.legend-parent-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||MPS Boundaries",
+    "selector": "div.map-border-style.group-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||MPS Boundaries",
+    "selector": "div#9d3efec3-b7d9-44e3-88c9-fd757d120374"
+  },
+  {
+    "tagName": "li",
+    "textContent": "||MPS Boundaries",
+    "selector": "li.list-group-item.layers-list-group-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||MPS Boundaries",
+    "selector": "div.flex-row.flex-grow.flex-align-center"
+  },
+  {
+    "tagName": "span",
+    "textContent": "||",
+    "selector": "span.react-sortable-layer-list-item-handle"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.ss-expander"
+  },
+  {
+    "tagName": "span",
+    "textContent": "MPS Boundaries",
+    "selector": "span.legend-name"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.toggle-wrap.flex-row.flex-align-center.flex-pull-right"
+  },
+  {
+    "tagName": "button",
+    "textContent": "",
+    "selector": "button.toggle-button"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.outer-slider.active"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.inner-slider.cd-not-clickable"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Emergency Service Boundaries",
+    "selector": "div.legend-parent-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Emergency Service Boundaries",
+    "selector": "div.map-border-style.group-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Emergency Service Boundaries",
+    "selector": "div#255ee5a7-30d8-4686-8a07-2a01d98b4fa9"
+  },
+  {
+    "tagName": "li",
+    "textContent": "||Emergency Service Boundaries",
+    "selector": "li.list-group-item.layers-list-group-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Emergency Service Boundaries",
+    "selector": "div.flex-row.flex-grow.flex-align-center"
+  },
+  {
+    "tagName": "span",
+    "textContent": "||",
+    "selector": "span.react-sortable-layer-list-item-handle"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.ss-expander"
+  },
+  {
+    "tagName": "span",
+    "textContent": "Emergency Service Boundaries",
+    "selector": "span.legend-name"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.toggle-wrap.flex-row.flex-align-center.flex-pull-right"
+  },
+  {
+    "tagName": "button",
+    "textContent": "",
+    "selector": "button.toggle-button"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.outer-slider.active"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.inner-slider.cd-not-clickable"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Traffic",
+    "selector": "div.legend-parent-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Traffic",
+    "selector": "div.map-border-style.group-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Traffic",
+    "selector": "div#f42ca98b-23b0-450b-b7ba-d09e1ee57970"
+  },
+  {
+    "tagName": "li",
+    "textContent": "||Traffic",
+    "selector": "li.list-group-item.layers-list-group-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Traffic",
+    "selector": "div.flex-row.flex-grow.flex-align-center"
+  },
+  {
+    "tagName": "span",
+    "textContent": "||",
+    "selector": "span.react-sortable-layer-list-item-handle"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.ss-expander"
+  },
+  {
+    "tagName": "span",
+    "textContent": "Traffic",
+    "selector": "span.legend-name"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.toggle-wrap.flex-row.flex-align-center.flex-pull-right"
+  },
+  {
+    "tagName": "button",
+    "textContent": "",
+    "selector": "button.toggle-button"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.outer-slider.active"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.inner-slider.cd-not-clickable"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||CCTV",
+    "selector": "div.legend-parent-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||CCTV",
+    "selector": "div.map-border-style.group-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||CCTV",
+    "selector": "div#2556167a-d6b2-4ffa-95f3-0b0df86803d5"
+  },
+  {
+    "tagName": "li",
+    "textContent": "||CCTV",
+    "selector": "li.list-group-item.layers-list-group-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||CCTV",
+    "selector": "div.flex-row.flex-grow.flex-align-center"
+  },
+  {
+    "tagName": "span",
+    "textContent": "||",
+    "selector": "span.react-sortable-layer-list-item-handle"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.ss-expander"
+  },
+  {
+    "tagName": "span",
+    "textContent": "CCTV",
+    "selector": "span.legend-name"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.toggle-wrap.flex-row.flex-align-center.flex-pull-right"
+  },
+  {
+    "tagName": "button",
+    "textContent": "",
+    "selector": "button.toggle-button"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.outer-slider.active"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.inner-slider.cd-not-clickable"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Emergency Calls",
+    "selector": "div.legend-parent-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Emergency Calls",
+    "selector": "div.map-border-style.false"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Emergency Calls",
+    "selector": "div#21e6567e-b6d4-4f6d-80c8-b3ff41abe4e1"
+  },
+  {
+    "tagName": "li",
+    "textContent": "||Emergency Calls",
+    "selector": "li.list-group-item.layers-list-group-item"
+  },
+  {
+    "tagName": "div",
+    "textContent": "||Emergency Calls",
+    "selector": "div.flex-row.flex-grow.flex-align-center"
+  },
+  {
+    "tagName": "span",
+    "textContent": "||",
+    "selector": "span.react-sortable-layer-list-item-handle"
+  },
+  {
+    "tagName": "span",
+    "textContent": "Emergency Calls",
+    "selector": "span.legend-name"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.toggle-wrap.flex-row.flex-align-center.flex-pull-right"
+  },
+  {
+    "tagName": "button",
+    "textContent": "",
+    "selector": "button.toggle-button"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.outer-slider"
+  },
+  {
+    "tagName": "div",
+    "textContent": "",
+    "selector": "div.inner-slider.cd-not-clickable"
+  },
+  {
+    "tagName": "div",
+    "textContent": "Save ChangesRestore DefaultsDrag the handles to change the order of layers on the map. Layers higher on the list will appear on top of layers lower on the list.",
+    "selector": "div"
+  },
+  {
+    "tagName": "div",
+    "textContent": "Save ChangesRestore Defaults",
+    "selector": "div.flex-row.map-legend-popover-footer-buttons"
+  },
+  {
+    "tagName": "div",
+    "textContent": "Save Changes",
+    "selector": "div.map-legend-popover-footer-buttons-inner-user-preferences"
+  },
+  {
+    "tagName": "button",
+    "textContent": "Save Changes",
+    "selector": "button.btn.btn-default"
+  },
+  {
+    "tagName": "div",
+    "textContent": "Restore Defaults",
+    "selector": "div.map-legend-popover-footer-buttons-inner"
+  },
+  {
+    "tagName": "button",
+    "textContent": "Restore Defaults",
+    "selector": "button.btn.btn-default"
+  },
+  {
+    "tagName": "img",
+    "textContent": "",
+    "selector": "img.btn-restore"
+  },
+  {
+    "tagName": "div",
+    "textContent": "Drag the handles to change the order of layers on the map. Layers higher on the list will appear on top of layers lower on the list.",
+    "selector": "div"
+  },
+  {
+    "tagName": "p",
+    "textContent": "Drag the handles to change the order of layers on the map. Layers higher on the list will appear on top of layers lower on the list.",
+    "selector": "p.footnote"
+  }
+]

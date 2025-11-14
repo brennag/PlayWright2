@@ -1,0 +1,605 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e5]:
+  - complementary [ref=e6]:
+    - generic [ref=e8]:
+      - generic [ref=e9] [cursor=pointer]:
+        - strong [ref=e10] [cursor=pointer]: HxGN
+        - generic [ref=e11] [cursor=pointer]: OnCall Despatch
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - generic "110111" [ref=e14]:
+            - generic [ref=e16]: "11"
+            - generic [ref=e17]: "110111"
+          - button "Log Out" [ref=e18] [cursor=pointer]:
+            - generic [ref=e19] [cursor=pointer]: Log Out
+        - generic [ref=e21] [cursor=pointer]:
+          - generic [ref=e22] [cursor=pointer]: Workspace Settings
+          - text: 
+        - generic [ref=e24] [cursor=pointer]:
+          - generic [ref=e25] [cursor=pointer]: Coverage
+          - text: 
+        - generic [ref=e27] [cursor=pointer]:
+          - generic [ref=e28] [cursor=pointer]: Preferences / Settings
+          - text: 
+        - generic [ref=e29]:
+          - generic [ref=e30] [cursor=pointer]:
+            - generic [ref=e31] [cursor=pointer]: Actions
+            - text: 
+          - generic [ref=e33]:
+            - generic [ref=e35] [cursor=pointer]:
+              - generic [ref=e36] [cursor=pointer]: Session
+              - text: 
+            - generic [ref=e38] [cursor=pointer]:
+              - generic [ref=e39] [cursor=pointer]: Unit
+              - text: 
+            - generic [ref=e41] [cursor=pointer]:
+              - generic [ref=e42] [cursor=pointer]: Incident
+              - text: 
+            - generic [ref=e43]:
+              - generic [ref=e44] [cursor=pointer]:
+                - generic [ref=e45] [cursor=pointer]: Communications
+                - text: 
+              - generic [ref=e47]:
+                - generic [ref=e48] [cursor=pointer]: External WebSites
+                - generic [ref=e49] [cursor=pointer]: Send SMS
+                - generic [ref=e50] [cursor=pointer]: Send Email
+                - generic [ref=e51] [cursor=pointer]: LifeX Call Intercom
+                - generic [ref=e52] [cursor=pointer]: LifeX Call Intercom
+            - generic [ref=e54] [cursor=pointer]:
+              - generic [ref=e55] [cursor=pointer]: Inquiry
+              - text: 
+            - generic [ref=e57] [cursor=pointer]:
+              - generic [ref=e58] [cursor=pointer]: Display
+              - text: 
+            - generic [ref=e60] [cursor=pointer]:
+              - generic [ref=e61] [cursor=pointer]: General Ad-Hoc Timer
+              - text: 
+        - generic [ref=e62]:
+          - generic [ref=e63] [cursor=pointer]:
+            - generic [ref=e65] [cursor=pointer]:
+              - generic [ref=e66] [cursor=pointer]: 
+              - generic [ref=e67] [cursor=pointer]: Feeds
+            - text: 
+          - generic [ref=e72] [cursor=pointer]:
+            - generic [ref=e73] [cursor=pointer]: 
+            - generic [ref=e74] [cursor=pointer]: Create New
+      - img "Hexagon Logo" [ref=e76]
+  - generic [ref=e77]:
+    - navigation [ref=e78]:
+      - button [ref=e79] [cursor=pointer]
+      - list [ref=e83]:
+        - button "Create Contact" [ref=e84] [cursor=pointer]:
+          - generic [ref=e85] [cursor=pointer]: Create Contact
+        - button "Incidents" [ref=e86] [cursor=pointer]:
+          - generic [ref=e87] [cursor=pointer]: Incidents
+        - button "Units" [ref=e88] [cursor=pointer]:
+          - generic [ref=e89] [cursor=pointer]: Units
+        - button "Informer" [ref=e90] [cursor=pointer]:
+          - generic [ref=e91] [cursor=pointer]: Informer
+        - button "Messages" [ref=e92] [cursor=pointer]:
+          - generic [ref=e93] [cursor=pointer]: Messages
+        - button "Broadcasts" [ref=e94] [cursor=pointer]:
+          - generic [ref=e95] [cursor=pointer]: Broadcasts
+        - button "Scheduled Incidents" [ref=e96] [cursor=pointer]:
+          - generic [ref=e97] [cursor=pointer]: Scheduled Incidents
+      - generic [ref=e98]:
+        - generic [ref=e99]:
+          - button "SOPs" [ref=e100] [cursor=pointer]
+          - button "Command Line" [ref=e101] [cursor=pointer]
+        - generic [ref=e102] [cursor=pointer]:
+          - button "Floating Command Line" [ref=e103] [cursor=pointer]:
+            - img [ref=e104] [cursor=pointer]
+          - button [ref=e106] [cursor=pointer]:
+            - img [ref=e108] [cursor=pointer]
+          - button "Ad-Hoc Timers" [ref=e109] [cursor=pointer]
+          - button "Messages" [ref=e110] [cursor=pointer]:
+            - img [ref=e111] [cursor=pointer]
+          - button "Broadcasts" [ref=e112] [cursor=pointer]:
+            - img [ref=e113] [cursor=pointer]
+          - button "Feeds" [ref=e114] [cursor=pointer]:
+            - img [ref=e115] [cursor=pointer]
+          - button "Contact Directory" [ref=e116] [cursor=pointer]
+          - button "" [ref=e118] [cursor=pointer]:
+            - generic [ref=e119] [cursor=pointer]: 
+          - button "About" [ref=e120] [cursor=pointer]
+    - text: 
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button:
+      - generic: ×
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button:   – + ×
+    - button:
+      - generic: ×
+    - generic: 
+    - generic [ref=e121]:
+      - generic:         
+    - generic [ref=e128]:
+      - generic [ref=e132]:
+        - generic [ref=e134]:
+          - generic:
+            - generic:
+              - generic:
+                - heading [level=1]: "0"
+          - generic [ref=e136]: Contact Information
+          - generic [ref=e137]:
+            - img [ref=e139] [cursor=pointer]
+            - generic:
+              - generic:
+                - img
+            - generic:
+              - img
+        - generic [ref=e141]:
+          - generic [ref=e142]:
+            - generic "Contact Form" [ref=e143] [cursor=pointer]:
+              - img
+            - generic "Comments" [ref=e144] [cursor=pointer]:
+              - img
+            - generic "Attachments" [ref=e145] [cursor=pointer]:
+              - img
+            - generic "Supp Info" [ref=e146] [cursor=pointer]:
+              - img
+          - generic [ref=e148]:
+            - generic [ref=e149]:
+              - generic [ref=e151]: Contact Form
+              - generic [ref=e170]:
+                - generic [ref=e177]:
+                  - generic [ref=e186]:
+                    - img [ref=e187]
+                    - heading "Attendance Location" [level=5] [ref=e188]
+                  - generic [ref=e195]:
+                    - generic [ref=e196]:
+                      - generic [ref=e197]:
+                        - textbox [ref=e198]
+                        - img [ref=e199]
+                      - button [ref=e202] [cursor=pointer]:
+                        - img [ref=e203] [cursor=pointer]: 
+                    - button "Verify" [ref=e206] [cursor=pointer]
+                  - heading "Incident Location" [level=5] [ref=e221]
+                  - generic [ref=e228]:
+                    - generic [ref=e229]:
+                      - generic [ref=e230]:
+                        - textbox [ref=e231]
+                        - img [ref=e232]
+                      - button [ref=e235] [cursor=pointer]:
+                        - img [ref=e236] [cursor=pointer]: 
+                    - button "Verify" [ref=e239] [cursor=pointer]
+                - generic [ref=e256]:
+                  - generic [ref=e263]:
+                    - generic [ref=e269]:
+                      - img [ref=e270]
+                      - heading "Type" [level=5] [ref=e271]
+                    - generic [ref=e280]:
+                      - generic [ref=e281]:
+                        - generic [ref=e282]: Select...
+                        - textbox [ref=e285]
+                      - img [ref=e289]
+                    - heading "Subtype" [level=5] [ref=e295]
+                    - generic [ref=e305]:
+                      - generic [ref=e306]:
+                        - generic [ref=e307]: Select...
+                        - textbox [ref=e310]
+                      - img [ref=e314]
+                  - generic [ref=e322]:
+                    - heading "Additional Info" [level=5] [ref=e327]
+                    - generic [ref=e331]:
+                      - textbox [ref=e332]
+                      - text: (LBL_CALLTAKER_additional_info)
+                    - heading "Incident Title" [level=5] [ref=e337]
+                    - generic [ref=e341]:
+                      - textbox [ref=e342]
+                      - text: (LBL_CALLTAKER_incident_title)
+                - generic [ref=e350]:
+                  - button "SMF Selector" [ref=e359] [cursor=pointer]
+                  - button "Crime Allegation" [ref=e365] [cursor=pointer]
+                  - button "Missing Person" [ref=e371] [cursor=pointer]
+                  - button "Hoax Call" [ref=e377] [cursor=pointer]
+                  - button "Silent Call" [ref=e383] [cursor=pointer]
+                  - button "Add Remark" [ref=e389] [cursor=pointer]
+                  - button "Run THRIVE+ assessment" [ref=e395] [cursor=pointer]
+                  - button "AMS URN Search" [ref=e401] [cursor=pointer]
+                - generic [ref=e405]:
+                  - generic [ref=e408] [cursor=pointer]: Caller Information
+                  - generic [ref=e417]:
+                    - generic [ref=e418]: (1)
+                    - generic [ref=e419]:
+                      - generic [ref=e421]:
+                        - generic [ref=e422]:
+                          - img "Avatar" [ref=e423]
+                          - img "CallerFlag" [ref=e424]
+                          - generic [ref=e425]: "1"
+                          - generic [ref=e426]:
+                            - generic [ref=e427]:
+                              - generic [ref=e428]:
+                                - heading "Caller Name" [level=2] [ref=e429]
+                                - heading "Phone Number" [level=2] [ref=e430]
+                                - heading "Source" [level=2] [ref=e431]
+                              - generic [ref=e432]:
+                                - heading "Bob" [level=2] [ref=e433]
+                                - heading "07412511475" [level=2] [ref=e434]:
+                                  - generic [ref=e435]: "07412511475"
+                                - heading "Non Emergency 101" [level=2] [ref=e436]
+                            - generic [ref=e437]:
+                              - heading [level=2]
+                            - 'heading "Caller Anonymous : No Date of Birth : 01/07/2008 Caller Type : Third Party Home Phone Number : 445566876" [level=2] [ref=e439]':
+                              - generic [ref=e440]:
+                                - paragraph [ref=e441]: Caller Anonymous
+                                - paragraph [ref=e442]: ":"
+                                - paragraph [ref=e443]: "No"
+                              - generic [ref=e444]:
+                                - paragraph [ref=e445]: Date of Birth
+                                - paragraph [ref=e446]: ":"
+                                - paragraph [ref=e447]: 01/07/2008
+                              - generic [ref=e448]:
+                                - paragraph [ref=e449]: Caller Type
+                                - paragraph [ref=e450]: ":"
+                                - paragraph [ref=e451]: Third Party
+                              - generic [ref=e452]:
+                                - paragraph [ref=e453]: Home Phone Number
+                                - paragraph [ref=e454]: ":"
+                                - paragraph [ref=e455]: "445566876"
+                            - heading "EISEC AML No Location available from EISEC AML" [level=2] [ref=e456]:
+                              - generic [ref=e458]:
+                                - generic [ref=e461] [cursor=pointer]:
+                                  - img [ref=e462] [cursor=pointer]
+                                  - text: EISEC AML
+                                - generic [ref=e463]:
+                                  - generic:
+                                    - generic [ref=e464]: No Location available from EISEC AML
+                                    - img [ref=e466] [cursor=pointer]
+                        - generic [ref=e474]:
+                          - img "Edit Caller" [ref=e476] [cursor=pointer]
+                          - img "Display EISEC Location" [ref=e484] [cursor=pointer]
+                          - generic:
+                            - img "View on Map"
+                      - group "Caller Flags" [ref=e492]:
+                        - generic [ref=e493]:
+                          - generic [ref=e494]:
+                            - img [ref=e495]
+                            - text: "Calls / Past week: 0"
+                          - generic [ref=e496]:
+                            - img [ref=e497]
+                            - text: "Interaction: 0"
+                          - generic [ref=e498]:
+                            - img [ref=e499]
+                            - text: "Latest: Anti Social Behaviour (ASB) - Personal"
+                        - generic [ref=e500]: Caller Flags
+                        - generic [ref=e501]:
+                          - generic [ref=e503]:
+                            - generic [ref=e505] [cursor=pointer]:
+                              - generic [ref=e506] [cursor=pointer]: Recent Contacts/Incidents
+                              - generic [ref=e507] [cursor=pointer]: "10"
+                            - generic [ref=e509] [cursor=pointer]:
+                              - generic [ref=e510] [cursor=pointer]: Special Situations/Known Caller
+                              - generic [ref=e511] [cursor=pointer]: "1"
+                            - generic [ref=e513] [cursor=pointer]:
+                              - generic [ref=e514] [cursor=pointer]: Location Comments
+                              - generic [ref=e515] [cursor=pointer]: "0"
+                          - generic [ref=e519]:
+                            - generic [ref=e520] [cursor=pointer]: Recent Incidents (Past 3 months)
+                            - generic [ref=e521]:
+                              - generic [ref=e523]:
+                                - img [ref=e524]
+                                - generic [ref=e525]:
+                                  - heading "MPS20251010000062" [level=1] [ref=e526]
+                                  - generic [ref=e527]: Anti Social Behaviour (ASB) - Personal
+                                - generic [ref=e528]:
+                                  - paragraph [ref=e531]: 10/10/2025 12:27:24
+                                  - generic [ref=e532] [cursor=pointer]: View Incident
+                              - generic [ref=e534]:
+                                - img [ref=e535]
+                                - generic [ref=e536]:
+                                  - heading "MPS20251010000061" [level=1] [ref=e537]
+                                  - generic [ref=e538]: Anti Social Behaviour (ASB) - Personal
+                                - generic [ref=e539]:
+                                  - paragraph [ref=e542]: 10/10/2025 12:23:16
+                                  - generic [ref=e543] [cursor=pointer]: View Incident
+                              - generic [ref=e545]:
+                                - img [ref=e546]
+                                - generic [ref=e547]:
+                                  - heading "MPS20251010000060" [level=1] [ref=e548]
+                                  - generic [ref=e549]: Anti Social Behaviour (ASB) - Personal
+                                - generic [ref=e550]:
+                                  - paragraph [ref=e553]: 10/10/2025 12:09:09
+                                  - generic [ref=e554] [cursor=pointer]: View Incident
+                              - generic [ref=e556]:
+                                - img [ref=e557]
+                                - generic [ref=e558]:
+                                  - heading "MPS20251010000055" [level=1] [ref=e559]
+                                  - generic [ref=e560]: Anti Social Behaviour (ASB) - Personal
+                                - generic [ref=e561]:
+                                  - paragraph [ref=e564]: 10/10/2025 11:32:30
+                                  - generic [ref=e565] [cursor=pointer]: View Incident
+                              - generic [ref=e567]:
+                                - img [ref=e568]
+                                - generic [ref=e569]:
+                                  - heading "MPS20251003000033" [level=1] [ref=e570]
+                                  - generic [ref=e571]: Anti Social Behaviour (ASB) - Personal
+                                - generic [ref=e572]:
+                                  - paragraph [ref=e575]: 03/10/2025 15:00:38
+                                  - generic [ref=e576] [cursor=pointer]: View Incident
+                              - generic [ref=e578]:
+                                - img [ref=e579]
+                                - generic [ref=e580]:
+                                  - heading "MPS20251003000032" [level=1] [ref=e581]
+                                  - generic [ref=e582]: Anti Social Behaviour (ASB) - Personal
+                                - generic [ref=e583]:
+                                  - paragraph [ref=e586]: 03/10/2025 14:42:55
+                                  - generic [ref=e587] [cursor=pointer]: View Incident
+                              - generic [ref=e589]:
+                                - img [ref=e590]
+                                - generic [ref=e591]:
+                                  - heading "MPS20251003000027" [level=1] [ref=e592]
+                                  - generic [ref=e593]: Anti Social Behaviour (ASB) - Personal
+                                - generic [ref=e594]:
+                                  - paragraph [ref=e597]: 03/10/2025 11:52:53
+                                  - generic [ref=e598] [cursor=pointer]: View Incident
+                              - generic [ref=e600]:
+                                - img [ref=e601]
+                                - generic [ref=e602]:
+                                  - heading "MPS20250909000016" [level=1] [ref=e603]
+                                  - generic [ref=e604]: Anti Social Behaviour (ASB) - Personal
+                                - generic [ref=e605]:
+                                  - paragraph [ref=e608]: 09/09/2025 15:24:05
+                                  - generic [ref=e609] [cursor=pointer]: View Incident
+                              - generic [ref=e611]:
+                                - img [ref=e612]
+                                - generic [ref=e613]:
+                                  - heading "MPS20250819000002" [level=1] [ref=e614]
+                                  - generic [ref=e615]: Anti Social Behaviour (ASB) - Personal
+                                - generic [ref=e616]:
+                                  - paragraph [ref=e619]: 19/08/2025 08:05:44
+                                  - generic [ref=e620] [cursor=pointer]: View Incident
+                              - generic [ref=e622]:
+                                - img [ref=e623]
+                                - generic [ref=e624]:
+                                  - heading "MPS20250804000021" [level=1] [ref=e625]
+                                  - generic [ref=e626]: Anti Social Behaviour (ASB) - Personal
+                                - generic [ref=e627]:
+                                  - paragraph [ref=e630]: 04/08/2025 12:02:28
+                                  - generic [ref=e631] [cursor=pointer]: View Incident
+                - generic [ref=e642]:
+                  - button "Copy Caller to Supp Info Person" [ref=e653] [cursor=pointer]
+                  - button "Locate Mobile" [ref=e659] [cursor=pointer]
+                  - button "Email Caller" [ref=e665] [cursor=pointer]
+                  - button "SMS" [ref=e671] [cursor=pointer]
+                  - button "Call Phone Number" [ref=e677] [cursor=pointer]
+                - generic [ref=e686]:
+                  - generic [ref=e688]: Recommend Response
+                  - generic [ref=e690] [cursor=pointer]: Edit Response
+                  - img [ref=e691] [cursor=pointer]
+                - generic [ref=e706]:
+                  - button "Close" [ref=e712] [cursor=pointer]:
+                    - generic [ref=e713] [cursor=pointer]: Close
+                  - button "Incident Routing" [ref=e720] [cursor=pointer]:
+                    - generic [ref=e721] [cursor=pointer]: Incident Routing
+            - text:  Type remark here and press enter to submit
+        - generic [ref=e724]:
+          - button "Create Contact" [ref=e725] [cursor=pointer]
+          - button "Schedule Follow-up" [disabled] [ref=e726]
+          - generic [ref=e727]:
+            - button "Send to Despatch"
+            - button:
+              - img: 
+      - generic [ref=e730]:
+        - generic [ref=e731]:
+          - generic [ref=e737]:
+            - generic [ref=e738]: "!"
+            - generic [ref=e739]:
+              - text: Showing
+              - strong [ref=e740]: 18/18 units
+              - text: (AS) and
+              - strong [ref=e741]: 1966/1966 incidents
+            - button "Show All" [ref=e742] [cursor=pointer]
+            - button "Dismiss" [ref=e743] [cursor=pointer]
+          - generic: ×
+          - generic:
+            - generic:
+              - generic [ref=e745] [cursor=pointer]:
+                - img [ref=e746] [cursor=pointer]
+                - img [ref=e747] [cursor=pointer]
+                - img [ref=e748] [cursor=pointer]
+                - text: 
+              - generic [ref=e750] [cursor=pointer]: "2"
+              - generic [ref=e754] [cursor=pointer]:
+                - img [ref=e755] [cursor=pointer]
+                - img [ref=e756] [cursor=pointer]
+                - img [ref=e757] [cursor=pointer]
+                - text: 
+              - generic [ref=e759] [cursor=pointer]:
+                - img [ref=e760] [cursor=pointer]
+                - img [ref=e761] [cursor=pointer]
+                - img [ref=e762] [cursor=pointer]
+                - text: 
+              - generic [ref=e764] [cursor=pointer]: "2"
+              - generic [ref=e768] [cursor=pointer]:
+                - img [ref=e769] [cursor=pointer]
+                - img [ref=e770] [cursor=pointer]
+                - img [ref=e771] [cursor=pointer]
+                - text: 
+              - generic [ref=e773] [cursor=pointer]:
+                - img [ref=e774] [cursor=pointer]
+                - img [ref=e775] [cursor=pointer]
+                - img [ref=e776] [cursor=pointer]
+                - text: 
+              - generic [ref=e778] [cursor=pointer]:
+                - img [ref=e779] [cursor=pointer]
+                - img [ref=e780] [cursor=pointer]
+                - img [ref=e781] [cursor=pointer]
+                - text: 
+              - generic [ref=e783] [cursor=pointer]: "2"
+              - generic [ref=e787] [cursor=pointer]:
+                - img [ref=e788] [cursor=pointer]
+                - img [ref=e789] [cursor=pointer]
+                - img [ref=e790] [cursor=pointer]
+                - text: 
+                - generic [ref=e792] [cursor=pointer]: "1"
+              - generic [ref=e794] [cursor=pointer]:
+                - img [ref=e795] [cursor=pointer]
+                - img [ref=e796] [cursor=pointer]
+                - img [ref=e797] [cursor=pointer]
+                - text: 
+              - generic [ref=e799] [cursor=pointer]:
+                - img [ref=e800] [cursor=pointer]
+                - img [ref=e801] [cursor=pointer]
+                - img [ref=e802] [cursor=pointer]
+                - text: 
+              - generic [ref=e804] [cursor=pointer]:
+                - img [ref=e805] [cursor=pointer]
+                - img [ref=e806] [cursor=pointer]
+                - img [ref=e807] [cursor=pointer]
+                - img [ref=e808] [cursor=pointer]
+                - text: 
+              - generic [ref=e810] [cursor=pointer]:
+                - img [ref=e811] [cursor=pointer]
+                - img [ref=e812] [cursor=pointer]
+                - img [ref=e813] [cursor=pointer]
+                - text: 
+                - generic [ref=e815] [cursor=pointer]: "1"
+              - generic [ref=e817] [cursor=pointer]: "3"
+              - generic [ref=e821] [cursor=pointer]: "2"
+              - generic [ref=e825] [cursor=pointer]: "9"
+              - generic [ref=e829] [cursor=pointer]: "3"
+              - img [ref=e834] [cursor=pointer]
+              - img [ref=e839] [cursor=pointer]
+              - generic [ref=e842] [cursor=pointer]: "2"
+              - generic [ref=e846] [cursor=pointer]: "5"
+              - img [ref=e851] [cursor=pointer]
+              - generic [ref=e855] [cursor=pointer]: "2"
+              - generic [ref=e859] [cursor=pointer]: "8"
+              - generic [ref=e863] [cursor=pointer]: "11"
+              - generic [ref=e867] [cursor=pointer]: "3"
+              - generic [ref=e880] [cursor=pointer]: "42"
+              - generic [ref=e884] [cursor=pointer]: "35"
+              - generic [ref=e888] [cursor=pointer]: "65"
+              - generic [ref=e892] [cursor=pointer]: "51"
+              - generic [ref=e896] [cursor=pointer]: "31"
+              - generic [ref=e900] [cursor=pointer]: "14"
+              - generic [ref=e904] [cursor=pointer]: "54"
+              - generic [ref=e908] [cursor=pointer]: "56"
+              - generic [ref=e912] [cursor=pointer]: "38"
+              - generic [ref=e916] [cursor=pointer]: "22"
+              - generic [ref=e920] [cursor=pointer]: "61"
+              - generic [ref=e924] [cursor=pointer]: "43"
+              - generic [ref=e928] [cursor=pointer]: "17"
+              - generic [ref=e932] [cursor=pointer]: "31"
+              - generic [ref=e936] [cursor=pointer]: "29"
+              - generic [ref=e940] [cursor=pointer]: "63"
+              - generic [ref=e944] [cursor=pointer]: "105"
+              - generic [ref=e948] [cursor=pointer]: "25"
+              - generic [ref=e952] [cursor=pointer]: "12"
+              - generic [ref=e956] [cursor=pointer]: "40"
+              - generic [ref=e960] [cursor=pointer]: "63"
+              - generic [ref=e964] [cursor=pointer]: "9"
+              - generic [ref=e968] [cursor=pointer]: "54"
+              - generic [ref=e972] [cursor=pointer]: "20"
+              - generic [ref=e976] [cursor=pointer]: "17"
+              - generic [ref=e980] [cursor=pointer]: "116"
+              - generic [ref=e984] [cursor=pointer]: "19"
+              - generic [ref=e988] [cursor=pointer]: "17"
+              - generic [ref=e992] [cursor=pointer]: "37"
+              - generic [ref=e996] [cursor=pointer]: "23"
+              - generic [ref=e1000] [cursor=pointer]: "76"
+              - generic [ref=e1004] [cursor=pointer]: "78"
+              - generic [ref=e1008] [cursor=pointer]: "40"
+              - generic [ref=e1012] [cursor=pointer]: "12"
+              - generic [ref=e1016] [cursor=pointer]: "20"
+              - generic [ref=e1020] [cursor=pointer]: "13"
+              - generic [ref=e1024] [cursor=pointer]: "12"
+              - generic [ref=e1028] [cursor=pointer]: "17"
+              - generic [ref=e1032] [cursor=pointer]: "11"
+              - generic [ref=e1036] [cursor=pointer]: "19"
+              - generic [ref=e1040] [cursor=pointer]: "13"
+              - generic [ref=e1044] [cursor=pointer]: "26"
+              - generic [ref=e1048] [cursor=pointer]: "22"
+              - generic [ref=e1052] [cursor=pointer]: "26"
+              - generic [ref=e1056] [cursor=pointer]: "21"
+              - generic [ref=e1060] [cursor=pointer]: "11"
+              - generic [ref=e1064] [cursor=pointer]: "12"
+              - generic [ref=e1068] [cursor=pointer]: "23"
+              - generic [ref=e1072] [cursor=pointer]: "12"
+              - generic [ref=e1076] [cursor=pointer]: "10"
+              - generic [ref=e1080] [cursor=pointer]: "18"
+              - generic [ref=e1084] [cursor=pointer]: "11"
+              - generic [ref=e1088] [cursor=pointer]: "12"
+              - generic [ref=e1092] [cursor=pointer]: "9"
+              - generic [ref=e1096] [cursor=pointer]: "18"
+              - generic [ref=e1100] [cursor=pointer]: "6"
+              - generic [ref=e1104] [cursor=pointer]: "15"
+              - generic [ref=e1108] [cursor=pointer]: "4"
+              - generic [ref=e1112] [cursor=pointer]: "7"
+              - generic [ref=e1116] [cursor=pointer]: "7"
+              - generic [ref=e1120] [cursor=pointer]: "7"
+              - generic [ref=e1124] [cursor=pointer]: "10"
+              - generic [ref=e1128] [cursor=pointer]: "3"
+              - generic [ref=e1132] [cursor=pointer]: "8"
+              - generic [ref=e1136] [cursor=pointer]: "6"
+              - generic [ref=e1140] [cursor=pointer]: "5"
+              - generic [ref=e1144] [cursor=pointer]: "6"
+              - generic [ref=e1148] [cursor=pointer]: "8"
+              - generic [ref=e1152] [cursor=pointer]: "3"
+              - generic [ref=e1156] [cursor=pointer]: "3"
+              - generic [ref=e1160] [cursor=pointer]: "2"
+              - generic [ref=e1164] [cursor=pointer]: "27"
+              - generic [ref=e1168] [cursor=pointer]: "2"
+              - img [ref=e1173] [cursor=pointer]
+              - generic [ref=e1177] [cursor=pointer]: "2"
+              - generic [ref=e1181] [cursor=pointer]: "32"
+            - generic:
+              - img
+          - text: 
+        - generic:
+          - img [ref=e1193] [cursor=pointer]
+          - button "Map Layers" [ref=e1197] [cursor=pointer]
+          - button "Geofences" [ref=e1198] [cursor=pointer]
+          - button "Map Graphics" [ref=e1199] [cursor=pointer]
+          - button "Area Zoom" [ref=e1200] [cursor=pointer]
+```

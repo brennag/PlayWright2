@@ -1,0 +1,2 @@
+'Create Contact' tab not found. Proceeding without clicking it.
+No new page was detected.

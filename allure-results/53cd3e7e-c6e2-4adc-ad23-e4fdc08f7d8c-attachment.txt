@@ -1,0 +1,16 @@
+==MAP_010 - User will be able to search for locations with various attributes==
+Create Contact page opened
+Database connected successfully.
+Database disconnected successfully.
+Dialog "Change Role" NOT displayed. Invoking the dialog using command.
+"CHANGE ROLE" command is executed
+Dialog "Change Role" displayed after invoking the command
+Dialog "Change Role" NOT displayed. Invoking the dialog using command.
+"CHANGE ROLE" command is executed
+Dialog "Change Role" displayed after invoking the command
+Opening the side menu...
+Number of options provided in Menu: 2
+Navigating to menu option: UI Configuration
+Expanding accordion: UI Configuration
+Navigating to menu option: Layout Manager
+Clicking submenu item: Layout Manager

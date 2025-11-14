@@ -1,0 +1,13 @@
+Create Contact page opened
+No of rows: 13
+Pass: Unit filters correctly applied
+Unit 'AS01' Selected successfully
+"UNIT PROPERTIES" command is executed
+Dialog "AS01 - Edit Unit Properties" displayed
+Personnel added successfully to the unit
+Dialog "Unit History" NOT displayed. Invoking the dialog using command.
+"Unit History -u AS01" command is executed
+Dialog "Unit History" displayed after invoking the command
+Unit History available for the search criteria
+There are 3 rows found for the Status . here are its values: UE - Date:(14/11/2025) & Time: (06:47:31),UE - Date:(14/11/2025) & Time: (06:52:22),UE - Date:(14/11/2025) & Time: (06:54:05)
+"Unit Properties -U AS01" command is executed

@@ -1,0 +1,679 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e5]:
+  - complementary [ref=e6]:
+    - generic [ref=e8]:
+      - generic [ref=e9] [cursor=pointer]:
+        - strong [ref=e10] [cursor=pointer]: HxGN
+        - generic [ref=e11] [cursor=pointer]: OnCall Despatch
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - generic "AU1" [ref=e14]:
+            - generic [ref=e16]: AU
+            - generic [ref=e17]: AU1
+          - button "Log Out" [ref=e18] [cursor=pointer]:
+            - generic [ref=e19] [cursor=pointer]: Log Out
+        - generic [ref=e21] [cursor=pointer]:
+          - generic [ref=e22] [cursor=pointer]: Workspace Settings
+          - text: 
+        - generic [ref=e24] [cursor=pointer]:
+          - generic [ref=e25] [cursor=pointer]: Coverage
+          - text: 
+        - generic [ref=e27] [cursor=pointer]:
+          - generic [ref=e28] [cursor=pointer]: Preferences / Settings
+          - text: 
+        - generic [ref=e29]:
+          - generic [ref=e30] [cursor=pointer]:
+            - generic [ref=e31] [cursor=pointer]: Actions
+            - text: 
+          - generic [ref=e33]:
+            - generic [ref=e35] [cursor=pointer]:
+              - generic [ref=e36] [cursor=pointer]: Session
+              - text: 
+            - generic [ref=e38] [cursor=pointer]:
+              - generic [ref=e39] [cursor=pointer]: Unit
+              - text: 
+            - generic [ref=e41] [cursor=pointer]:
+              - generic [ref=e42] [cursor=pointer]: Incident
+              - text: 
+            - generic [ref=e44] [cursor=pointer]:
+              - generic [ref=e45] [cursor=pointer]: Communications
+              - text: 
+            - generic [ref=e47] [cursor=pointer]:
+              - generic [ref=e48] [cursor=pointer]: Inquiry
+              - text: 
+            - generic [ref=e50] [cursor=pointer]:
+              - generic [ref=e51] [cursor=pointer]: Display
+              - text: 
+            - generic [ref=e53] [cursor=pointer]:
+              - generic [ref=e54] [cursor=pointer]: General Ad-Hoc Timer
+              - text: 
+        - generic [ref=e55]:
+          - generic [ref=e56] [cursor=pointer]:
+            - generic [ref=e58] [cursor=pointer]:
+              - generic [ref=e59] [cursor=pointer]: 
+              - generic [ref=e60] [cursor=pointer]: Feeds
+            - text: 
+          - generic [ref=e65] [cursor=pointer]:
+            - generic [ref=e66] [cursor=pointer]: 
+            - generic [ref=e67] [cursor=pointer]: Create New
+      - img "Hexagon Logo" [ref=e69]
+  - generic [ref=e70]:
+    - navigation [ref=e71]:
+      - button [ref=e72] [cursor=pointer]
+      - list [ref=e76]:
+        - button "Create Contact" [ref=e77] [cursor=pointer]:
+          - generic [ref=e78] [cursor=pointer]: Create Contact
+        - button "Incidents" [ref=e79] [cursor=pointer]:
+          - generic [ref=e80] [cursor=pointer]: Incidents
+        - button "Units" [ref=e81] [cursor=pointer]:
+          - generic [ref=e82] [cursor=pointer]: Units
+        - button "Informer" [ref=e83] [cursor=pointer]:
+          - generic [ref=e84] [cursor=pointer]: Informer
+        - button "Messages" [ref=e85] [cursor=pointer]:
+          - generic [ref=e86] [cursor=pointer]: Messages
+        - button "Broadcasts" [ref=e87] [cursor=pointer]:
+          - generic [ref=e88] [cursor=pointer]: Broadcasts
+        - button "Scheduled Incidents" [ref=e89] [cursor=pointer]:
+          - generic [ref=e90] [cursor=pointer]: Scheduled Incidents
+      - generic [ref=e91]:
+        - generic [ref=e92]:
+          - button "SOPs" [ref=e93] [cursor=pointer]
+          - button "Command Line" [ref=e94] [cursor=pointer]
+        - generic [ref=e95] [cursor=pointer]:
+          - button "Floating Command Line" [ref=e96] [cursor=pointer]:
+            - img [ref=e97] [cursor=pointer]
+          - button [ref=e99] [cursor=pointer]:
+            - img [ref=e101] [cursor=pointer]
+          - button "Ad-Hoc Timers" [ref=e102] [cursor=pointer]
+          - button "25" [ref=e103] [cursor=pointer]:
+            - img [ref=e104] [cursor=pointer]
+            - generic [ref=e105] [cursor=pointer]: "25"
+          - button "Broadcasts" [ref=e106] [cursor=pointer]:
+            - img [ref=e107] [cursor=pointer]
+          - button "Feeds" [ref=e108] [cursor=pointer]:
+            - img [ref=e109] [cursor=pointer]
+          - button "Contact Directory" [ref=e110] [cursor=pointer]
+          - button "" [ref=e112] [cursor=pointer]:
+            - generic [ref=e113] [cursor=pointer]: 
+          - button "About" [ref=e114] [cursor=pointer]
+    - text: 
+    - button
+    - button
+    - 'button "Unit History – × Date and Time Date Setting Last Hour Date from Date to 13 / 11 / 2025 11 : 54 13 / 11 / 2025 12 : 54 Search Criteria Common Device Information Unit ID Incident ID AD1 Employee ID Position Id Select... Action Code Agency Select... MPS Despatch Group Unit Type Select... Select... Station Vehicle Select... Cancel Submit Search Criteria Search Results Preview 0 Matches"':
+      - generic [ref=e116] [cursor=pointer]:
+        - generic [ref=e117]:
+          - generic [ref=e118]: Unit History
+          - generic [ref=e119]:
+            - text: 
+            - button "–" [ref=e120] [cursor=pointer]
+            - text: +
+            - button "×" [ref=e121] [cursor=pointer]
+        - generic [ref=e122] [cursor=pointer]:
+          - generic [ref=e123] [cursor=pointer]:
+            - generic [ref=e132] [cursor=pointer]:
+              - heading "Date and Time" [level=4] [ref=e137] [cursor=pointer]
+              - generic [ref=e144] [cursor=pointer]:
+                - heading "Date Setting" [level=5] [ref=e149]
+                - generic [ref=e160]:
+                  - generic [ref=e161]:
+                    - generic [ref=e162]: Last Hour
+                    - textbox
+                  - img [ref=e166]
+                - generic [ref=e169] [cursor=pointer]:
+                  - heading "Date from" [level=5] [ref=e173]
+                  - heading "Date to" [level=5] [ref=e177]
+                - generic [ref=e178] [cursor=pointer]:
+                  - generic [ref=e186] [cursor=pointer]:
+                    - spinbutton [ref=e187]: "13"
+                    - generic [ref=e188] [cursor=pointer]: /
+                    - spinbutton [ref=e189]: "11"
+                    - generic [ref=e190] [cursor=pointer]: /
+                    - spinbutton [ref=e191]: "2025"
+                    - spinbutton [ref=e193]: "11"
+                    - generic [ref=e194] [cursor=pointer]: ":"
+                    - spinbutton [ref=e195]: "54"
+                  - generic [ref=e203] [cursor=pointer]:
+                    - spinbutton [ref=e204]: "13"
+                    - generic [ref=e205] [cursor=pointer]: /
+                    - spinbutton [ref=e206]: "11"
+                    - generic [ref=e207] [cursor=pointer]: /
+                    - spinbutton [ref=e208]: "2025"
+                    - spinbutton [ref=e210]: "12"
+                    - generic [ref=e211] [cursor=pointer]: ":"
+                    - spinbutton [ref=e212]: "54"
+              - heading "Search Criteria" [level=4] [ref=e217] [cursor=pointer]
+              - generic [ref=e221] [cursor=pointer]:
+                - generic [ref=e222] [cursor=pointer]:
+                  - button "Common" [ref=e223] [cursor=pointer]:
+                    - generic [ref=e224] [cursor=pointer]: Common
+                  - button "Device Information" [ref=e225] [cursor=pointer]:
+                    - generic [ref=e226] [cursor=pointer]: Device Information
+                - generic [ref=e230] [cursor=pointer]:
+                  - generic [ref=e231] [cursor=pointer]:
+                    - heading "Unit ID" [level=5] [ref=e235]
+                    - heading "Incident ID" [level=5] [ref=e239]
+                  - generic [ref=e240] [cursor=pointer]:
+                    - textbox [active] [ref=e244]: AD1
+                    - textbox [ref=e248]
+                  - generic [ref=e249] [cursor=pointer]:
+                    - heading "Employee ID" [level=5] [ref=e253]
+                    - heading "Position Id" [level=5] [ref=e257]
+                  - generic [ref=e258] [cursor=pointer]:
+                    - generic [ref=e265]:
+                      - textbox [ref=e269]
+                      - generic [ref=e270]:
+                        - img [ref=e272]
+                        - img [ref=e276]
+                    - generic [ref=e285]:
+                      - generic [ref=e286]:
+                        - generic [ref=e287]: Select...
+                        - textbox [ref=e290]
+                      - img [ref=e294]
+                  - generic [ref=e296] [cursor=pointer]:
+                    - heading "Action Code" [level=5] [ref=e300]
+                    - heading "Agency" [level=5] [ref=e304]
+                  - generic [ref=e305] [cursor=pointer]:
+                    - generic [ref=e314]:
+                      - generic [ref=e315]:
+                        - generic [ref=e316]: Select...
+                        - textbox [ref=e319]
+                      - img [ref=e323]
+                    - generic [ref=e332]:
+                      - generic [ref=e333]:
+                        - generic [ref=e335]: MPS
+                        - textbox [ref=e338]
+                      - generic [ref=e339]:
+                        - img [ref=e341]
+                        - img [ref=e345]
+                  - generic [ref=e347] [cursor=pointer]:
+                    - heading "Despatch Group" [level=5] [ref=e351]
+                    - heading "Unit Type" [level=5] [ref=e355]
+                  - generic [ref=e356] [cursor=pointer]:
+                    - generic [ref=e364]:
+                      - generic [ref=e365]:
+                        - generic [ref=e366]: Select...
+                        - textbox [ref=e369]
+                      - img [ref=e373]
+                    - generic [ref=e381]:
+                      - generic [ref=e382]:
+                        - generic [ref=e383]: Select...
+                        - textbox [ref=e386]
+                      - img [ref=e390]
+                  - generic [ref=e392] [cursor=pointer]:
+                    - heading "Station" [level=5] [ref=e396]
+                    - heading "Vehicle" [level=5] [ref=e400]
+                  - generic [ref=e401] [cursor=pointer]:
+                    - textbox [ref=e405]
+                    - generic [ref=e412]:
+                      - generic [ref=e413]:
+                        - generic [ref=e414]: Select...
+                        - textbox [ref=e417]
+                      - img [ref=e421]
+            - generic [ref=e423] [cursor=pointer]:
+              - button "Cancel" [ref=e424] [cursor=pointer]
+              - button "Submit" [ref=e425] [cursor=pointer]
+          - generic [ref=e426] [cursor=pointer]:
+            - heading "Search Criteria" [level=5] [ref=e428] [cursor=pointer]
+            - generic [ref=e429] [cursor=pointer]:
+              - heading "Search Results Preview" [level=5] [ref=e430] [cursor=pointer]
+              - generic [ref=e431] [cursor=pointer]:
+                - heading "0" [level=2] [ref=e432] [cursor=pointer]
+                - heading "Matches" [level=5] [ref=e433] [cursor=pointer]
+    - button
+    - button
+    - button
+    - button
+    - button:
+      - generic: ×
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button:   – + ×
+    - button:
+      - generic: ×
+    - generic: 
+    - generic [ref=e436]:
+      - generic:         
+    - generic [ref=e447]:
+      - generic [ref=e448]:
+        - generic [ref=e452]:
+          - button "AS (14/18)" [ref=e453] [cursor=pointer]:
+            - generic [ref=e454] [cursor=pointer]: AS
+            - generic [ref=e455] [cursor=pointer]: (14/18)
+          - button "ASE (16)" [ref=e456] [cursor=pointer]:
+            - generic [ref=e457] [cursor=pointer]: ASE
+            - generic [ref=e458] [cursor=pointer]: (16)
+        - generic [ref=e459]:
+          - button "Print" [ref=e460] [cursor=pointer]:
+            - img [ref=e461] [cursor=pointer]
+          - button "Edit Current Tab" [ref=e465] [cursor=pointer]:
+            - img [ref=e466] [cursor=pointer]
+      - generic [ref=e468]:
+        - generic [ref=e470]:
+          - generic [ref=e472]:
+            - img [ref=e473]
+            - generic [ref=e474]: "Showing 18 units based on tab filters:"
+            - generic [ref=e475]: "MPS: MPS, AS: MPS | AS"
+          - generic [ref=e476]:
+            - generic [ref=e479]:
+              - searchbox "Search Units..." [ref=e480]
+              - img [ref=e481]
+            - button "Filters" [ref=e483] [cursor=pointer]:
+              - img "Filters" [ref=e484] [cursor=pointer]
+            - button "Re-order Columns" [ref=e485] [cursor=pointer]:
+              - img "Re-order Columns" [ref=e486] [cursor=pointer]
+            - button "Hide Selected Unit(s) Details" [ref=e487] [cursor=pointer]:
+              - img "Hide Selected Unit(s) Details" [ref=e488] [cursor=pointer]
+          - generic [ref=e489]:
+            - img [ref=e491]
+            - generic [ref=e492]: Showing 14 results (filtered on Status) within "AS".
+        - generic [ref=e493]:
+          - generic [ref=e495]:
+            - generic:
+              - generic:
+                - row "Unit ID Info Linked Unit Status Time in Status UPDATES Type Timer Incident Queue Agency Despatch Group Unit Group Name Current Location Sector GPS STATUS Personnel Skills Alarm RVP Incident Type Incident Subtype Geofence GPS Time" [ref=e496]:
+                  - checkbox [ref=e499]
+                  - generic [ref=e501] [cursor=pointer]:
+                    - generic [ref=e503] [cursor=pointer]: Unit ID
+                    - generic [ref=e504] [cursor=pointer]:
+                      - button [ref=e505]
+                      - status [ref=e506] [cursor=pointer]
+                    - 'generic "Filter by: Unit ID" [ref=e508] [cursor=pointer]':
+                      - button "〉"
+                  - generic [ref=e510] [cursor=pointer]:
+                    - generic [ref=e512] [cursor=pointer]: Info
+                    - generic [ref=e513] [cursor=pointer]:
+                      - button [ref=e514]
+                      - status [ref=e515] [cursor=pointer]
+                  - generic [ref=e517] [cursor=pointer]:
+                    - generic [ref=e519] [cursor=pointer]: Linked Unit
+                    - generic [ref=e520] [cursor=pointer]:
+                      - button [ref=e521]
+                      - status [ref=e522] [cursor=pointer]
+                    - 'generic "Filter by: Linked Unit" [ref=e524] [cursor=pointer]':
+                      - button "〉"
+                  - generic [ref=e526] [cursor=pointer]:
+                    - generic [ref=e528] [cursor=pointer]: Status
+                    - generic [ref=e529] [cursor=pointer]:
+                      - button [ref=e530]
+                      - status [ref=e531] [cursor=pointer]
+                    - 'generic "Filter by: Status" [ref=e533] [cursor=pointer]':
+                      - button "〉"
+                  - generic [ref=e535] [cursor=pointer]:
+                    - generic [ref=e537] [cursor=pointer]: Time in Status
+                    - generic [ref=e538] [cursor=pointer]:
+                      - button [ref=e539]
+                      - status [ref=e540] [cursor=pointer]
+                    - 'generic "Filter by: Time in Status" [ref=e542] [cursor=pointer]':
+                      - button "〉"
+                  - generic [ref=e544] [cursor=pointer]:
+                    - generic [ref=e546] [cursor=pointer]: UPDATES
+                    - generic [ref=e547] [cursor=pointer]:
+                      - button [ref=e548]
+                      - status [ref=e549] [cursor=pointer]
+                  - generic [ref=e551] [cursor=pointer]:
+                    - generic [ref=e553] [cursor=pointer]: Type
+                    - generic [ref=e554] [cursor=pointer]:
+                      - button [ref=e555]
+                      - status [ref=e556] [cursor=pointer]
+                    - 'generic "Filter by: Type" [ref=e558] [cursor=pointer]':
+                      - button "〉"
+                  - generic [ref=e560] [cursor=pointer]:
+                    - generic [ref=e562] [cursor=pointer]: Timer
+                    - generic [ref=e563] [cursor=pointer]:
+                      - button [ref=e564]
+                      - status [ref=e565] [cursor=pointer]
+                    - 'generic "Filter by: Timer" [ref=e567] [cursor=pointer]':
+                      - button "〉"
+                  - generic [ref=e569] [cursor=pointer]:
+                    - generic [ref=e571] [cursor=pointer]: Incident
+                    - generic [ref=e572] [cursor=pointer]:
+                      - button [ref=e573]
+                      - status [ref=e574] [cursor=pointer]
+                    - 'generic "Filter by: Incident" [ref=e576] [cursor=pointer]':
+                      - button "〉"
+                  - generic [ref=e578] [cursor=pointer]:
+                    - generic [ref=e580] [cursor=pointer]: Queue
+                    - generic [ref=e581] [cursor=pointer]:
+                      - button [ref=e582]
+                      - status [ref=e583] [cursor=pointer]
+                  - generic "Agency" [ref=e584] [cursor=pointer]:
+                    - generic:
+                      - generic "Agency":
+                        - generic: Agency
+                      - generic [ref=e585] [cursor=pointer]:
+                        - button [ref=e586]
+                        - status [ref=e587] [cursor=pointer]
+                  - generic [ref=e589] [cursor=pointer]:
+                    - generic [ref=e591] [cursor=pointer]: Despatch Group
+                    - generic [ref=e592] [cursor=pointer]:
+                      - button [ref=e593]
+                      - status [ref=e594] [cursor=pointer]
+                    - 'generic "Filter by: Despatch Group" [ref=e596] [cursor=pointer]':
+                      - button "〉"
+                  - generic [ref=e598] [cursor=pointer]:
+                    - generic [ref=e600] [cursor=pointer]: Unit Group Name
+                    - generic [ref=e601] [cursor=pointer]:
+                      - button [ref=e602]
+                      - status [ref=e603] [cursor=pointer]
+                    - 'generic "Filter by: Unit Group Name" [ref=e605] [cursor=pointer]':
+                      - button "〉"
+                  - generic [ref=e607] [cursor=pointer]:
+                    - generic [ref=e609] [cursor=pointer]: Current Location
+                    - generic [ref=e610] [cursor=pointer]:
+                      - button [ref=e611]
+                      - status [ref=e612] [cursor=pointer]
+                    - 'generic "Filter by: Current Location" [ref=e614] [cursor=pointer]':
+                      - button "〉"
+                  - generic [ref=e616] [cursor=pointer]:
+                    - generic [ref=e618] [cursor=pointer]: Sector
+                    - generic [ref=e619] [cursor=pointer]:
+                      - button [ref=e620]
+                      - status [ref=e621] [cursor=pointer]
+                    - 'generic "Filter by: Sector" [ref=e623] [cursor=pointer]':
+                      - button "〉"
+                  - generic [ref=e625] [cursor=pointer]:
+                    - generic [ref=e627] [cursor=pointer]: GPS STATUS
+                    - generic [ref=e628] [cursor=pointer]:
+                      - button [ref=e629]
+                      - status [ref=e630] [cursor=pointer]
+                    - 'generic "Filter by: GPS STATUS" [ref=e632] [cursor=pointer]':
+                      - button "〉"
+                  - generic [ref=e634] [cursor=pointer]:
+                    - generic [ref=e636] [cursor=pointer]: Personnel Skills
+                    - generic [ref=e637] [cursor=pointer]:
+                      - button [ref=e638]
+                      - status [ref=e639] [cursor=pointer]
+                  - generic "Alarm" [ref=e640] [cursor=pointer]:
+                    - generic:
+                      - generic "Alarm":
+                        - generic: Alarm
+                      - generic [ref=e641] [cursor=pointer]:
+                        - button [ref=e642]
+                        - status [ref=e643] [cursor=pointer]
+                  - generic [ref=e645] [cursor=pointer]:
+                    - generic [ref=e647] [cursor=pointer]: RVP
+                    - generic [ref=e648] [cursor=pointer]:
+                      - button [ref=e649]
+                      - status [ref=e650] [cursor=pointer]
+                    - 'generic "Filter by: RVP" [ref=e652] [cursor=pointer]':
+                      - button "〉"
+                  - generic [ref=e654] [cursor=pointer]:
+                    - generic [ref=e656] [cursor=pointer]: Incident Type
+                    - generic [ref=e657] [cursor=pointer]:
+                      - button [ref=e658]
+                      - status [ref=e659] [cursor=pointer]
+                    - 'generic "Filter by: Incident Type" [ref=e661] [cursor=pointer]':
+                      - button "〉"
+                  - generic [ref=e663] [cursor=pointer]:
+                    - generic [ref=e665] [cursor=pointer]: Incident Subtype
+                    - generic [ref=e666] [cursor=pointer]:
+                      - button [ref=e667]
+                      - status [ref=e668] [cursor=pointer]
+                    - 'generic "Filter by: Incident Subtype" [ref=e670] [cursor=pointer]':
+                      - button "〉"
+                  - generic [ref=e672] [cursor=pointer]:
+                    - generic [ref=e674] [cursor=pointer]: Geofence
+                    - generic [ref=e675] [cursor=pointer]:
+                      - button [ref=e676]
+                      - status [ref=e677] [cursor=pointer]
+                    - 'generic "Filter by: Geofence" [ref=e679] [cursor=pointer]':
+                      - button "〉"
+                  - generic [ref=e681] [cursor=pointer]:
+                    - generic [ref=e683] [cursor=pointer]: GPS Time
+                    - generic [ref=e684] [cursor=pointer]:
+                      - button [ref=e685]
+                      - status [ref=e686] [cursor=pointer]
+                    - 'generic "Filter by: GPS Time" [ref=e688] [cursor=pointer]':
+                      - button "〉"
+                - status [ref=e691]
+                - generic [ref=e694]:
+                  - row "AD1 BRENNAN, Gary; 111; Personnel, Test Available 559:45:34 info iconinfo icon AREA MPS AS FLAT 5 OVERY HOUSE WEBBER ROW LONDON SE1 8QX ASE None" [ref=e696] [cursor=pointer]:
+                    - checkbox [checked] [ref=e699]
+                    - generic [ref=e706] [cursor=pointer]: AD1
+                    - img "BRENNAN, Gary; 111; Personnel, Test" [ref=e712] [cursor=pointer]
+                    - generic [ref=e722] [cursor=pointer]: Available
+                    - generic [ref=e731] [cursor=pointer]:
+                      - img "info icon" [ref=e732] [cursor=pointer]
+                      - img "info icon" [ref=e733] [cursor=pointer]
+                    - generic [ref=e740] [cursor=pointer]: AREA
+                    - generic [ref=e752] [cursor=pointer]: MPS
+                    - generic [ref=e758] [cursor=pointer]: AS
+                    - generic [ref=e767] [cursor=pointer]: FLAT 5 OVERY HOUSE WEBBER ROW LONDON SE1 8QX
+                    - generic [ref=e773] [cursor=pointer]: ASE
+                    - button [ref=e798] [cursor=pointer]:
+                      - img [ref=e799] [cursor=pointer]
+                  - row "AS01 Available 360:13:14 info icon AFO MPS AS FLAT 4 34 ELDER ROAD LONDON SE27 9ND ASE None WSIADMIN,CREADMIN" [ref=e804] [cursor=pointer]:
+                    - checkbox [ref=e807]
+                    - generic [ref=e814] [cursor=pointer]: AS01
+                    - generic [ref=e829] [cursor=pointer]: Available
+                    - img "info icon" [ref=e839] [cursor=pointer]
+                    - generic [ref=e846] [cursor=pointer]: AFO
+                    - generic [ref=e858] [cursor=pointer]: MPS
+                    - generic [ref=e864] [cursor=pointer]: AS
+                    - generic [ref=e873] [cursor=pointer]: FLAT 4 34 ELDER ROAD LONDON SE27 9ND
+                    - generic [ref=e879] [cursor=pointer]: ASE
+                    - generic [ref=e889] [cursor=pointer]: WSIADMIN,CREADMIN
+                    - button [ref=e908] [cursor=pointer]:
+                      - img [ref=e909] [cursor=pointer]
+                  - row "AS04 Available 196:35:56 info icon AFO MPS AS 74 CORNWALL SQUARE KENNINGS WAY LONDON SE11 4JW ASW None" [ref=e914] [cursor=pointer]:
+                    - checkbox [ref=e917]
+                    - generic [ref=e924] [cursor=pointer]: AS04
+                    - generic [ref=e939] [cursor=pointer]: Available
+                    - img "info icon" [ref=e949] [cursor=pointer]
+                    - generic [ref=e956] [cursor=pointer]: AFO
+                    - generic [ref=e968] [cursor=pointer]: MPS
+                    - generic [ref=e974] [cursor=pointer]: AS
+                    - generic [ref=e983] [cursor=pointer]: 74 CORNWALL SQUARE KENNINGS WAY LONDON SE11 4JW
+                    - generic [ref=e989] [cursor=pointer]: ASW
+                    - button [ref=e1014] [cursor=pointer]:
+                      - img [ref=e1015] [cursor=pointer]
+                  - row "AS05 Available 335:49:39 info icon AFO MPS AS 74 CORNWALL SQUARE KENNINGS WAY LONDON SE11 4JW ASW None" [ref=e1020] [cursor=pointer]:
+                    - checkbox [ref=e1023]
+                    - generic [ref=e1030] [cursor=pointer]: AS05
+                    - generic [ref=e1045] [cursor=pointer]: Available
+                    - img "info icon" [ref=e1055] [cursor=pointer]
+                    - generic [ref=e1062] [cursor=pointer]: AFO
+                    - generic [ref=e1074] [cursor=pointer]: MPS
+                    - generic [ref=e1080] [cursor=pointer]: AS
+                    - generic [ref=e1089] [cursor=pointer]: 74 CORNWALL SQUARE KENNINGS WAY LONDON SE11 4JW
+                    - generic [ref=e1095] [cursor=pointer]: ASW
+                    - button [ref=e1120] [cursor=pointer]:
+                      - img [ref=e1121] [cursor=pointer]
+                  - row "AutoUnit01 Available 655:17:33 info icon AFO MPS AS FLAT 5 OVERY HOUSE WEBBER ROW LONDON SE1 8QX ASE None WSIADMIN,CREADMIN" [ref=e1126] [cursor=pointer]:
+                    - checkbox [ref=e1129]
+                    - generic [ref=e1136] [cursor=pointer]: AutoUnit01
+                    - generic [ref=e1151] [cursor=pointer]: Available
+                    - img "info icon" [ref=e1161] [cursor=pointer]
+                    - generic [ref=e1168] [cursor=pointer]: AFO
+                    - generic [ref=e1180] [cursor=pointer]: MPS
+                    - generic [ref=e1186] [cursor=pointer]: AS
+                    - generic [ref=e1195] [cursor=pointer]: FLAT 5 OVERY HOUSE WEBBER ROW LONDON SE1 8QX
+                    - generic [ref=e1201] [cursor=pointer]: ASE
+                    - generic [ref=e1211] [cursor=pointer]: WSIADMIN,CREADMIN
+                    - button [ref=e1230] [cursor=pointer]:
+                      - img [ref=e1231] [cursor=pointer]
+                  - row "AutoUnit03 Available 749:04:16 info icon AFO MPS AS 12 CALVERT ROAD GREENWICH SE10 0DF ASE None WSIADMIN,CREADMIN" [ref=e1236] [cursor=pointer]:
+                    - checkbox [ref=e1239]
+                    - generic [ref=e1246] [cursor=pointer]: AutoUnit03
+                    - generic [ref=e1261] [cursor=pointer]: Available
+                    - img "info icon" [ref=e1271] [cursor=pointer]
+                    - generic [ref=e1278] [cursor=pointer]: AFO
+                    - generic [ref=e1290] [cursor=pointer]: MPS
+                    - generic [ref=e1296] [cursor=pointer]: AS
+                    - generic [ref=e1305] [cursor=pointer]: 12 CALVERT ROAD GREENWICH SE10 0DF
+                    - generic [ref=e1311] [cursor=pointer]: ASE
+                    - generic [ref=e1321] [cursor=pointer]: WSIADMIN,CREADMIN
+                    - button [ref=e1340] [cursor=pointer]:
+                      - img [ref=e1341] [cursor=pointer]
+                  - row "AutoUnit04 Available 816:48:10 info icon AFO MPS AS 2 CHANCELLOR GROVE LONDON SE21 8EG ASE None" [ref=e1346] [cursor=pointer]:
+                    - checkbox [ref=e1349]
+                    - generic [ref=e1356] [cursor=pointer]: AutoUnit04
+                    - generic [ref=e1371] [cursor=pointer]: Available
+                    - img "info icon" [ref=e1381] [cursor=pointer]
+                    - generic [ref=e1388] [cursor=pointer]: AFO
+                    - generic [ref=e1400] [cursor=pointer]: MPS
+                    - generic [ref=e1406] [cursor=pointer]: AS
+                    - generic [ref=e1415] [cursor=pointer]: 2 CHANCELLOR GROVE LONDON SE21 8EG
+                    - generic [ref=e1421] [cursor=pointer]: ASE
+                    - button [ref=e1446] [cursor=pointer]:
+                      - img [ref=e1447] [cursor=pointer]
+                  - row "AutoUnit05 Available 816:48:10 info icon AFO MPS AS FLAT 1 CALVERTON 240 ALBANY ROAD LONDON SE5 0AP ASE None" [ref=e1452] [cursor=pointer]:
+                    - checkbox [ref=e1455]
+                    - generic [ref=e1462] [cursor=pointer]: AutoUnit05
+                    - generic [ref=e1477] [cursor=pointer]: Available
+                    - img "info icon" [ref=e1487] [cursor=pointer]
+                    - generic [ref=e1494] [cursor=pointer]: AFO
+                    - generic [ref=e1506] [cursor=pointer]: MPS
+                    - generic [ref=e1512] [cursor=pointer]: AS
+                    - generic [ref=e1521] [cursor=pointer]: FLAT 1 CALVERTON 240 ALBANY ROAD LONDON SE5 0AP
+                    - generic [ref=e1527] [cursor=pointer]: ASE
+                    - button [ref=e1552] [cursor=pointer]:
+                      - img [ref=e1553] [cursor=pointer]
+                  - row "IRUnit1 Available 736:07:41 info icon MPS AS 501 DASHWOOD STUDIOS 126 WALWORTH ROAD LONDON SE17 1JQ ASE None" [ref=e1558] [cursor=pointer]:
+                    - checkbox [ref=e1561]
+                    - generic [ref=e1568] [cursor=pointer]: IRUnit1
+                    - generic [ref=e1583] [cursor=pointer]: Available
+                    - img "info icon" [ref=e1593] [cursor=pointer]
+                    - generic [ref=e1609] [cursor=pointer]: MPS
+                    - generic [ref=e1615] [cursor=pointer]: AS
+                    - generic [ref=e1624] [cursor=pointer]: 501 DASHWOOD STUDIOS 126 WALWORTH ROAD LONDON SE17 1JQ
+                    - generic [ref=e1630] [cursor=pointer]: ASE
+                    - button [ref=e1655] [cursor=pointer]:
+                      - img [ref=e1656] [cursor=pointer]
+                  - row "IRUnit2 Available 811:45:13 info icon MPS AS POST OFFICE 25 DENMARK HILL LONDON SE5 8RT ASE None" [ref=e1661] [cursor=pointer]:
+                    - checkbox [ref=e1664]
+                    - generic [ref=e1671] [cursor=pointer]: IRUnit2
+                    - generic [ref=e1686] [cursor=pointer]: Available
+                    - img "info icon" [ref=e1696] [cursor=pointer]
+                    - generic [ref=e1712] [cursor=pointer]: MPS
+                    - generic [ref=e1718] [cursor=pointer]: AS
+                    - generic [ref=e1727] [cursor=pointer]: POST OFFICE 25 DENMARK HILL LONDON SE5 8RT
+                    - generic [ref=e1733] [cursor=pointer]: ASE
+                    - button [ref=e1758] [cursor=pointer]:
+                      - img [ref=e1759] [cursor=pointer]
+                  - row "IRUnit3 Available 736:04:28 info icon MPS AS 2 COIN STREET LONDON SE1 9NS ASE None" [ref=e1764] [cursor=pointer]:
+                    - checkbox [ref=e1767]
+                    - generic [ref=e1774] [cursor=pointer]: IRUnit3
+                    - generic [ref=e1789] [cursor=pointer]: Available
+                    - img "info icon" [ref=e1799] [cursor=pointer]
+                    - generic [ref=e1815] [cursor=pointer]: MPS
+                    - generic [ref=e1821] [cursor=pointer]: AS
+                    - generic [ref=e1830] [cursor=pointer]: 2 COIN STREET LONDON SE1 9NS
+                    - generic [ref=e1836] [cursor=pointer]: ASE
+                    - button [ref=e1861] [cursor=pointer]:
+                      - img [ref=e1862] [cursor=pointer]
+                  - row "KUNIT Available 816:48:11 info icon APTCAR MPS AS FLAT 221 IRVING HOUSE DODDINGTON GROVE LONDON SE17 3TS ASE None" [ref=e1867] [cursor=pointer]:
+                    - checkbox [ref=e1870]
+                    - generic [ref=e1877] [cursor=pointer]: KUNIT
+                    - generic [ref=e1892] [cursor=pointer]: Available
+                    - img "info icon" [ref=e1902] [cursor=pointer]
+                    - generic [ref=e1909] [cursor=pointer]: APTCAR
+                    - generic [ref=e1921] [cursor=pointer]: MPS
+                    - generic [ref=e1927] [cursor=pointer]: AS
+                    - generic [ref=e1936] [cursor=pointer]: FLAT 221 IRVING HOUSE DODDINGTON GROVE LONDON SE17 3TS
+                    - generic [ref=e1942] [cursor=pointer]: ASE
+                    - button [ref=e1967] [cursor=pointer]:
+                      - img [ref=e1968] [cursor=pointer]
+                  - row "TESTUNIT Available 532:06:04 info icon AREA MPS AS 4 PARK HOUSE 59 CHAUCER ROAD LONDON SE24 0NZ ASE None GeoFence_1759162853003 GeoFence_1759163114871 GeoFence_1760021073939 GeoFence_1760339703395 GeoFence_1760340152776 GeoFence_1760340478386" [ref=e1973] [cursor=pointer]:
+                    - checkbox [ref=e1976]
+                    - generic [ref=e1983] [cursor=pointer]: TESTUNIT
+                    - generic [ref=e1998] [cursor=pointer]: Available
+                    - img "info icon" [ref=e2008] [cursor=pointer]
+                    - generic [ref=e2015] [cursor=pointer]: AREA
+                    - generic [ref=e2027] [cursor=pointer]: MPS
+                    - generic [ref=e2033] [cursor=pointer]: AS
+                    - generic [ref=e2042] [cursor=pointer]: 4 PARK HOUSE 59 CHAUCER ROAD LONDON SE24 0NZ
+                    - generic [ref=e2048] [cursor=pointer]: ASE
+                    - generic [ref=e2068] [cursor=pointer]:
+                      - generic [ref=e2074] [cursor=pointer]: GeoFence_1759162853003
+                      - generic [ref=e2080] [cursor=pointer]: GeoFence_1759163114871
+                      - generic [ref=e2086] [cursor=pointer]: GeoFence_1760021073939
+                      - generic [ref=e2092] [cursor=pointer]: GeoFence_1760339703395
+                      - generic [ref=e2098] [cursor=pointer]: GeoFence_1760340152776
+                      - generic [ref=e2104] [cursor=pointer]: GeoFence_1760340478386
+                    - button [ref=e2110] [cursor=pointer]:
+                      - img [ref=e2111] [cursor=pointer]
+                  - row "TESTUNIT2 Available 360:20:46 info icon AFO MPS AS 109 KINGLAKE STREET LONDON SE17 2RD ASE None" [ref=e2116] [cursor=pointer]:
+                    - checkbox [ref=e2119]
+                    - generic [ref=e2126] [cursor=pointer]: TESTUNIT2
+                    - generic [ref=e2141] [cursor=pointer]: Available
+                    - img "info icon" [ref=e2151] [cursor=pointer]
+                    - generic [ref=e2158] [cursor=pointer]: AFO
+                    - generic [ref=e2170] [cursor=pointer]: MPS
+                    - generic [ref=e2176] [cursor=pointer]: AS
+                    - generic [ref=e2185] [cursor=pointer]: 109 KINGLAKE STREET LONDON SE17 2RD
+                    - generic [ref=e2191] [cursor=pointer]: ASE
+                    - button [ref=e2216] [cursor=pointer]:
+                      - img [ref=e2217] [cursor=pointer]
+          - generic [ref=e2221]:
+            - generic [ref=e2224]:
+              - generic [ref=e2225]:
+                - generic [ref=e2227]: AD1
+                - generic [ref=e2228]: Available
+              - generic [ref=e2231]:
+                - img "Shift end at 14:15" [ref=e2232]
+                - generic [ref=e2234]: Shift end at 14:15
+              - generic [ref=e2235]:
+                - generic [ref=e2236]: Enable Person Level Tracking
+                - button [ref=e2239] [cursor=pointer]
+            - generic [ref=e2242]:
+              - button "Change Status" [ref=e2244] [cursor=pointer]: Change Status
+              - button "Actions" [ref=e2247] [cursor=pointer]: Actions
+            - generic [ref=e2249]:
+              - button "Shift History" [ref=e2250] [cursor=pointer]
+              - button "Personnel" [ref=e2251] [cursor=pointer]
+              - button "Unit Timers" [ref=e2252] [cursor=pointer]
+            - generic [ref=e2253]:
+              - generic [ref=e2254]: Shift History (0 incidents)
+              - table [ref=e2255]:
+                - rowgroup [ref=e2256]:
+                  - columnheader [ref=e2257] [cursor=pointer]
+                  - columnheader "Incident" [ref=e2258] [cursor=pointer]:
+                    - generic [ref=e2259] [cursor=pointer]: Incident
+                  - columnheader "Time" [ref=e2260] [cursor=pointer]:
+                    - generic [ref=e2261] [cursor=pointer]: Time
+                    - img [ref=e2263] [cursor=pointer]: 
+                  - columnheader [ref=e2265] [cursor=pointer]
+```

@@ -1,0 +1,46 @@
+{
+   "Operatorusername":"AU1",
+   "Operatorpassword":"Ingr.112233",
+   "Operatorposition":"110110/AU1",
+   "OperatorRole":"AS Operator",
+   "OperatorWorkspace":"DespASE",
+
+   "FCOusername":"FCO1",
+   "FCOpassword":"Ingr.112233",
+   "FCOposition":"10101/AutoFCO1",
+   "FCORole":"First Contact Operator",
+   "FCOWorkspace":"FCO 2 Screen",
+
+   "Supervisorusername":"AU1SUP1",
+   "Supervisorpassword":"Ingr.112233",
+   "Supervisorposition":"101/AU1SUP1",
+   "SupervisorRole":"AS Supervisor",
+   "SupervisorWorkspace":"SupASE",
+
+   "Firearmsusername":"Firearms",
+   "Firearmspassword":"Ingr.112233",
+   "Firearmsposition":"99/Firearms",
+   
+   "Restrictedusername":"RU1",
+   "Restricteduserpwd":"Ingr.112233",
+   "Restricteduserposition":"RU1/RU1",
+   "RestrictedRole":"AS Operator",
+   "RestrictedWorkspace":"DespASE",
+   
+   "URL":"https://swicv-prd-ap1.ingrnet.com/oncall",
+  
+   "language":"English - UK",
+
+
+   "IncidentLocation" :"24 ELMWOOD ROAD LONDON SE24 9NU",
+   "IncidentType":"P09 - Domestic Incident",
+   "IncidentSubType":"PQ33 - In Progress",
+
+   "DBServername":"swicv-prd-ap1",
+   "DBname":"sqldb-lmetprddispatch",
+   "DBusername":"cad_owner",
+   "DBpassword":"1u18Dm99WHPgzp5R"
+
+   
+
+}

@@ -1,0 +1,5 @@
+Create Contact page opened
+No of rows: 14
+Pass: Unit filters correctly applied
+Unit 'AD1' Selected successfully
+"UNIT PROPERTIES" command is executed

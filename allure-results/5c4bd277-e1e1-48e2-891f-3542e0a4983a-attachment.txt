@@ -1,0 +1,111 @@
+==MAP_010 - User will be able to search for locations with various attributes==
+Create Contact page opened
+Database connected successfully.
+Database disconnected successfully.
+DB_UnitId: AD1
+DB_Status: Available
+DB_StatusChangeTime: 2025-10-21T05:10:49.000Z
+DB_AssignedAgencyEventId: null
+DB_Beat: ASE
+DB_DispatchGroup: AS
+DB_UnitType: AREA
+DB_Location: FLAT 5 OVERY HOUSE WEBBER ROW LONDON SE1 8QX
+DB_AgencyEventId: null
+DB_AgencyEventTypeCode: null
+DB_AgencyEventSubtypeCode: null
+No of rows: 1
+Pass: Unit filters correctly applied
+No of rows: 14
+Pass: Unit filters correctly applied
+No of rows: 2
+Pass: Unit filters correctly applied
+No of rows: 2
+Pass: Unit filters correctly applied
+No of rows: 18
+Pass: Unit filters correctly applied
+Total Pages:  2
+Navigating to Map Page
+Number of options provided in Menu: 3
+Menu options: Actions, Display, Reset Map View to Saved
+Side Menu Opened
+Side Menu is visible
+Menu button clicked.
+Navigating to option 'Actions' (index 0).
+Found 12 collapsible elements in the menu.
+Checking collapsible element 0: 'Workspace Settings'
+Checking collapsible element 1: 'Coverage'
+Checking collapsible element 2: 'Preferences / Settings'
+Checking collapsible element 3: 'ActionsSessionUnitIncidentCommunicationsInquiryDisplayGeneral Ad-Hoc Timer'
+Match found for 'Actions' in collapsible element 3.
+Dropdown for 'Actions' is already open.
+Finished processing option 'Actions' (index 0).
+Navigating to option 'Display' (index 1).
+Found 12 collapsible elements in the menu.
+Checking collapsible element 0: 'Workspace Settings'
+Checking collapsible element 1: 'Coverage'
+Checking collapsible element 2: 'Preferences / Settings'
+Checking collapsible element 3: 'ActionsSessionUnitIncidentCommunicationsInquiryDisplayGeneral Ad-Hoc Timer'
+Match found for 'Display' in collapsible element 3.
+Dropdown for 'Display' is closed. Clicking to open it.
+Finished processing option 'Display' (index 1).
+Handling the last option in the list: 'Reset Map View to Saved'
+The last option 'Reset Map View to Saved' is a non-collapsible menu item. Clicking it now.
+mapShowAllUnitsAndIncidents_button is visible, proceeding with the flow.
+Showing all Units
+Notification ribbon dismissed
+Dialog "Change Role" NOT displayed. Invoking the dialog using command.
+"CHANGE ROLE" command is executed
+Dialog "Change Role" displayed after invoking the command
+Dialog "Change Role" NOT displayed. Invoking the dialog using command.
+"CHANGE ROLE" command is executed
+Dialog "Change Role" displayed after invoking the command
+Opening the side menu...
+Number of options provided in Menu: 2
+Navigating to menu option: UI Configuration
+Expanding accordion: UI Configuration
+Navigating to menu option: Layout Manager
+Clicking submenu item: Layout Manager
+Waiting for a new page to open...
+Page title: Map - HxGN OnCall® Despatch
+Map page found!
+Verifying the map page title...
+Dismissing all notifications on the map page...
+Returning the map page...
+Total Pages:  2
+Navigating to Map Page
+Number of options provided in Menu: 3
+Menu options: Actions, Display, Reset Map View to Saved
+Side Menu Opened
+Side Menu is visible
+Menu button clicked.
+Navigating to option 'Actions' (index 0).
+Found 12 collapsible elements in the menu.
+Checking collapsible element 0: 'Workspace Settings'
+Checking collapsible element 1: 'Coverage'
+Checking collapsible element 2: 'Preferences / Settings'
+Checking collapsible element 3: 'ActionsSessionUnitIncidentCommunicationsInquiryDisplayGeneral Ad-Hoc Timer'
+Match found for 'Actions' in collapsible element 3.
+Dropdown for 'Actions' is already open.
+Finished processing option 'Actions' (index 0).
+Navigating to option 'Display' (index 1).
+Found 12 collapsible elements in the menu.
+Checking collapsible element 0: 'Workspace Settings'
+Checking collapsible element 1: 'Coverage'
+Checking collapsible element 2: 'Preferences / Settings'
+Checking collapsible element 3: 'ActionsSessionUnitIncidentCommunicationsInquiryDisplayGeneral Ad-Hoc Timer'
+Match found for 'Display' in collapsible element 3.
+Dropdown for 'Display' is closed. Clicking to open it.
+Finished processing option 'Display' (index 1).
+Handling the last option in the list: 'Reset Map View to Saved'
+The last option 'Reset Map View to Saved' is a non-collapsible menu item. Clicking it now.
+mapShowAllUnitsAndIncidents_button is visible, proceeding with the flow.
+Showing all Units
+Notification ribbon dismissed
+Cleared all existing filters.
+Selected Unit ID: AD1
+Filtered results found: 1 rows.
+Double-clicked on unit with ID: AD1
+Filters cleared successfully.
+Total Pages:  2
+Navigating to Map Page
+Unit dialog displayed

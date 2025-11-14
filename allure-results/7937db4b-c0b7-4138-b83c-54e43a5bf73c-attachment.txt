@@ -1,0 +1,11 @@
+Create Contact page opened
+No of rows: 14
+Pass: Unit filters correctly applied
+Unit 'AD1' Selected successfully
+"UNIT PROPERTIES" command is executed
+Dialog "AD1 - Edit Unit Properties" displayed
+Personnel already exists with provided details
+Dialog "Unit History" NOT displayed. Invoking the dialog using command.
+"Unit History -u AD1" command is executed
+Dialog "Unit History" displayed after invoking the command
+Unit History NOT available for the search criteria

@@ -1,0 +1,33 @@
+Create Contact page opened
+Total Pages:  2
+Navigating to Map Page
+ℹ️ Opening Geofences panel from the map tool...
+✅ Geofences panel is visible.
+Clicking on the 'Open Geofence Editor' button...
+✅ Geofence Editor is now visible.
+[SearchGeofenceInEditor] Starting search for geofence with ID: GeoFence_1758269344106
+[SearchGeofenceInEditor] Clicking the search textbox...
+[SearchGeofenceInEditor] Filling the search textbox with geofence ID: GeoFence_1758269344106
+[SearchGeofenceInEditor] Pressing 'Enter' to execute the search...
+[SearchGeofenceInEditor] Waiting for the geofence to appear in the list...
+[SearchGeofenceInEditor] Validating that the geofence ID matches...
+[SearchGeofenceInEditor] Clicking on the geofence with ID: GeoFence_1758269344106
+[SearchGeofenceInEditor] Geofence with ID "GeoFence_1758269344106" selected successfully.
+Checking if geofence "GeoFence_1758269344106" is visible on the map...
+Geofence "GeoFence_1758269344106" is visible on the map.
+Geofence editor closed.
+"ZOOM IN" command is executed
+"ZOOM IN" command is executed
+"ZOOM IN" command is executed
+🔄 Attempting to open the Geofences panel...
+✅ Geofences panel is visible after clicking the button.
+Disabled the Geofence Labels toggle button
+🔍 Checking visibility for geofence labels containing: GeoFence_
+[GeofenceLabelVisible] Locating labels on the map...
+[GeofenceLabelVisible] Found 0 label(s) on the map.
+❌ No labels found on the map.
+Enabled the Geofence Labels toggle button
+🔍 Checking visibility for geofence labels containing: GeoFence_
+[GeofenceLabelVisible] Locating labels on the map...
+[GeofenceLabelVisible] Found 97 label(s) on the map.
+✅ Found 96 label(s) containing "GeoFence_" visible on the map.
